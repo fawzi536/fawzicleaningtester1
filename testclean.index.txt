@@ -300,6 +300,349 @@
       padding: 10px;
       height: fit-content;
     }
+
+    .inventory-management-dashboard {
+      padding: 12px 12px 8px;
+      gap: 8px;
+    }
+
+    .inventory-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .inventory-tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .inventory-tab-bar .btn-option {
+      flex: 1 1 auto;
+      min-width: 140px;
+      border-radius: 6px;
+      padding: 8px 14px;
+      text-align: center;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .inventory-tab-bar .btn-option.active {
+      background: #F2BC1B;
+      color: #000;
+      border-color: transparent;
+    }
+
+    .inventory-tab-bar .btn-option:not(.active) {
+      background: #171717;
+      border-color: #333;
+    }
+
+    .inventory-tab-content {
+      padding: 0;
+    }
+
+    .inventory-table-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      width: 100%;
+    }
+
+    .inventory-data-table {
+      width: 100%;
+      table-layout: auto;
+      min-width: 100%;
+    }
+
+    .inventory-data-table {
+      border-collapse: collapse;
+    }
+
+    .inventory-data-table thead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #0a0a0a;
+    }
+
+    .inventory-data-table th {
+      padding: 12px 10px;
+      font-size: 13px;
+      text-align: center;
+      background: #0a0a0a;
+      border-bottom: 2px solid #222;
+      position: relative;
+      z-index: 15;
+      vertical-align: middle;
+    }
+
+    .inventory-data-table td {
+      padding: 10px;
+      font-size: 13px;
+      color: #ddd;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    .table-scroll.inventory-table-scroll {
+      max-height: 600px;
+      border: 1px solid #333;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+      overflow: visible;
+    }
+
+    .table-scroll.inventory-table-scroll table {
+      width: 100%;
+    }
+
+    .table-scroll.inventory-table-scroll tbody {
+      display: block;
+      overflow-y: auto;
+      max-height: 540px;
+      width: 100%;
+    }
+
+    .table-scroll.inventory-table-scroll thead tr,
+    .table-scroll.inventory-table-scroll tbody tr {
+      display: table;
+      width: 100%;
+      table-layout: fixed;
+    }
+
+    .inventory-controls {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 8px;
+    }
+
+    .btn-clear-filters {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #F2BC1B;
+      background: #0f0f0f;
+      color: #F2BC1B;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-clear-filters:hover:not(:disabled) {
+      background: #171717;
+      border-color: #F2BC1B;
+    }
+
+    .btn-clear-filters:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .header-with-filter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      position: relative;
+      width: 100%;
+      min-height: 24px;
+      text-align: center;
+    }
+
+    .filter-trigger {
+      min-width: 22px;
+      height: 22px;
+      border: none;
+      background: transparent;
+      color: #F2BC1B;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      line-height: 1;
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    .header-with-filter .header-label {
+      font-weight: 600;
+      color: #F2BC1B;
+      text-align: left;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .filter-trigger {
+      min-width: 24px;
+      height: 24px;
+      border: none;
+      background: transparent;
+      color: #F2BC1B;
+      border-radius: 0;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      line-height: 1;
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    .filter-trigger:hover {
+      opacity: 0.8;
+      transform: scale(1.1);
+    }
+
+    .filter-panel {
+      position: fixed;
+      min-width: 220px;
+      max-width: 280px;
+      background: #0a0a0a;
+      border: 1px solid #333;
+      border-radius: 8px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+      padding: 10px;
+      z-index: 10000;
+      display: none;
+    }
+
+    .filter-dropdown-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .filter-search {
+      width: 100%;
+      background: #121212;
+      border: 1px solid #333;
+      color: #F2BC1B;
+      padding: 6px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      outline: none;
+      margin-bottom: 6px;
+    }
+
+    .filter-search:focus {
+      border-color: #F2BC1B;
+      box-shadow: 0 0 4px rgba(242,188,27,0.2);
+    }
+
+    .filter-options-list {
+      max-height: 180px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .filter-options-list::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .filter-options-list::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .filter-options-list::-webkit-scrollbar-thumb {
+      background: #444;
+      border-radius: 3px;
+    }
+
+    .filter-option-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #ccc;
+      font-size: 11px;
+      padding: 3px 0;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .filter-option-none {
+      font-weight: 700;
+      color: #F2BC1B;
+    }
+
+    .filter-option-item:hover {
+      color: #F2BC1B;
+    }
+
+    .filter-option-item input {
+      accent-color: #F2BC1B;
+      width: 13px;
+      height: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .filter-option-item.disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .filter-option-item.disabled input {
+      cursor: not-allowed;
+    }
+
+    .date-range-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .date-range-row label {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11px;
+      color: #999;
+    }
+
+    .date-range-row input {
+      width: 100%;
+      background: #121212;
+      border: 1px solid #333;
+      color: #F2BC1B;
+      padding: 6px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      outline: none;
+    }
+
+    .date-range-row input:focus {
+      border-color: #F2BC1B;
+      box-shadow: 0 0 4px rgba(242,188,27,0.2);
+    }
+
+    .date-range-row input {
+      width: 100%;
+    }
+
+    .inventory-management-dashboard .section-title {
+      margin-bottom: 0;
+      border-bottom: none;
+      font-size: 16px;
+    }
+
+    .btn-back.compact {
+      padding: 6px 10px;
+      font-size: 13px;
+    }
     
     .form-section.full-width {
       grid-column: 1 / -1;
@@ -469,38 +812,38 @@
     .modal-overlay.hidden { display: none; }
 
     .modal {
-      background: #0f0f0f;
-      border: 1px solid #333;
-      border-radius: 8px;
-      padding: 16px;
+      background: rgba(16, 16, 16, 0.98);
+      border: 1px solid #444;
+      border-radius: 12px;
+      padding: 20px;
       width: min(520px, 100%);
       position: relative;
-      box-shadow: 0 14px 40px rgba(0,0,0,0.4), 0 0 0 1px rgba(242,188,27,0.1);
+      box-shadow: 0 18px 45px rgba(0,0,0,0.5), 0 0 0 1px rgba(242,188,27,0.08);
     }
 
     .modal h3 {
-      margin: 0 0 10px 0;
+      margin: 0 0 14px 0;
       color: #F2BC1B;
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 800;
     }
 
     .modal .modal-actions {
       display: flex;
-      gap: 8px;
+      gap: 10px;
       justify-content: flex-start;
-      margin-top: 12px;
+      margin-top: 18px;
       flex-wrap: wrap;
     }
 
     .modal .modal-actions .btn-primary { min-width: 140px; }
 
     .modal .modal-actions .btn-secondary {
-      background: #2a2a2a;
+      background: #222;
       color: #fff;
-      border: 1px solid #444;
-      padding: 10px 14px;
-      border-radius: 6px;
+      border: 1px solid #555;
+      padding: 10px 16px;
+      border-radius: 8px;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -544,22 +887,34 @@
     /* Buttons */
     .btn-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-      gap: 6px;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      grid-auto-rows: minmax(48px, auto);
+      gap: 8px;
       margin-top: 6px;
+      width: 100%;
+      justify-items: stretch;
     }
     
     .btn-option {
-      background: #2a2a2a;
-      border: 1px solid #404040;
-      border-radius: 4px;
-      padding: 10px 8px;
+      background: #1f1f1f;
+      border: 1px solid rgba(242, 188, 27, 0.35);
+      border-radius: 8px;
+      padding: 10px 12px;
       cursor: pointer;
       transition: all 0.2s ease;
       text-align: center;
-      font-size: 13px;
-      color: #ccc;
-      font-weight: 600;
+      font-size: 14px;
+      color: #f3f3f3;
+      font-weight: 700;
+      min-height: 44px;
+      min-width: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.3;
     }
     
     .btn-option:hover {
@@ -635,6 +990,23 @@
       background: transparent;
       color: #F2BC1B;
       border: 1px solid #F2BC1B;
+    }
+
+    .tire-action-btn {
+      border-radius: 999px;
+      background: linear-gradient(145deg, #1b1b1b 0%, #2b2b2b 100%);
+      color: #F2BC1B;
+      border: 1px solid rgba(242, 188, 27, 0.35);
+      padding: 12px 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      transition: all 0.25s ease;
+    }
+
+    .tire-action-btn:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(145deg, #252525 0%, #393939 100%);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      color: #fff;
     }
 
     .btn-outline:hover {
@@ -1197,23 +1569,25 @@
     }
 
     .oil-card {
-      background: #1a1a1a;
-      border: 1px solid #F2BC1B;
-      border-radius: 8px;
-      padding: 16px;
+      background: linear-gradient(180deg, #111111 0%, #0c0c0c 100%);
+      border: 1px solid rgba(242, 188, 27, 0.95);
+      border-radius: 12px;
+      padding: 18px;
       color: #fff;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
     }
 
     .oil-card-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .oil-card-header h4 {
       margin: 0;
       color: #F2BC1B;
+      font-size: 1rem;
     }
 
     .oil-price {
@@ -1222,10 +1596,55 @@
       color: #4ade80;
     }
 
+    .oil-card-details {
+      border-top: 1px solid rgba(242, 188, 27, 0.15);
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+
     .oil-card-details p {
-      margin: 4px 0;
+      margin: 6px 0;
+    }
+
+    .major-service-info {
+      cursor: pointer;
+      color: #F2BC1B;
+      font-size: 16px;
+    }
+
+    .service-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .oil-service-options {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(140px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .invoice-details {
+      display: grid;
+      gap: 10px;
+      padding: 14px 0;
+      color: #ddd;
+      border-top: 1px solid #333;
+      margin-top: 14px;
+    }
+
+    .invoice-details p {
+      margin: 0;
       font-size: 14px;
-      color: #ccc;
+      color: #ddd;
+    }
+
+    .custom-filter-group {
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
     }
 
     .oil-copy-btn {
@@ -1237,6 +1656,7 @@
       padding: 10px;
       border-radius: 4px;
       cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
     }
 
     .oil-copy-btn:hover {
@@ -1245,6 +1665,10 @@
 
     .oil-copy-btn.success {
       background: #16a34a;
+    }
+
+    .oil-copy-btn.failure {
+      background: #dc2626;
     }
 
     .driver-filters {
@@ -2125,7 +2549,7 @@
     /* Wash Cards Compact */
     .wash-cards-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 8px;
       margin-top: 6px;
     }
@@ -2188,12 +2612,17 @@
       color: #fff;
       border: none;
       border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 12px;
+      padding: 8px 14px;
+      min-width: 72px;
+      height: 36px;
+      font-size: 13px;
       font-weight: 700;
       cursor: pointer;
-      width: auto;
-      margin: 1px 2px 1px 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin: 0;
       white-space: nowrap;
       transition: all 0.2s ease;
     }
@@ -2259,6 +2688,7 @@
     .prot-important{ margin-top:12px; padding:12px; border-radius:8px; background: rgba(127,29,29,0.04); border:1px solid #ef4444; color:#ffb3b3; font-weight:700 }
     .prot-toast{ position:fixed; top:80px; right:40px; background:#F2BC1B; color:#000; padding:12px 16px; border-radius:10px; border:1px solid rgba(0,0,0,0.12); box-shadow:0 12px 40px rgba(0,0,0,0.6); display:none; z-index:1500; font-weight:700 }
     .battery-toast{ position:fixed; top:20px; left:50%; transform:translateX(-50%) translateY(-20px) scale(0.95); background:#10b981; color:#fff; padding:18px 28px; border-radius:20px; border:2px solid rgba(255,255,255,0.3); box-shadow:0 20px 60px rgba(0,0,0,0.8), 0 0 30px rgba(16,185,129,0.4); display:none; z-index:2000; font-weight:700; font-size:15px; transition:all 0.3s ease; text-align:center; max-width:90%; white-space:nowrap; }
+    
     /* Coordinates toast */
     .coords-toast{position:fixed;bottom:24px;left:24px;min-width:200px;max-width:calc(100vw - 48px);z-index:2200;padding:12px 16px;border-radius:10px;color:#000;font-weight:700;box-shadow:0 10px 28px rgba(0,0,0,0.45);display:none}
     .coords-toast.success{background:#10b981;color:#fff}
@@ -2474,7 +2904,7 @@
    </main>
   </div><!-- Fullscreen Iframe Wrapper (Hidden by default) -->
   <div id="fullscreenIframeWrapper" class="fullscreen-iframe-wrapper hidden">
-   <div class="fullscreen-iframe-header"><button class="btn-back" onclick="closeFullscreenIframe()"> <span>←</span> <span>رجوع</span> </button>
+   <div class="fullscreen-iframe-header"><button class="btn-back" onclick="closeFullscreenIframe()"> <span>←</span> <span>Back</span> </button>
    </div>
    <div class="fullscreen-iframe-container" id="fullscreenIframeContainer">
    </div>
@@ -2485,7 +2915,7 @@
     const GOOGLE_SHEET_ID = '1x2ongtstODqEEWh_jAwN8zLHjsYeIppk8EH_Q1CXMzk';
     const USERS_SHEET_NAME = 'users';
     const GOOGLE_SHEET_URL = `https://docs.google.com/spreadsheets/d/${GOOGLE_SHEET_ID}/gviz/tq?tqx=out:json&sheet=${USERS_SHEET_NAME}`;
-    const SITE_VERSION = '2.5';
+    const SITE_VERSION = '2.8';
     
     let usersData = [];
     let isAuthenticated = false;
@@ -2821,6 +3251,66 @@
       return rows;
     }
 
+    function copyToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise((resolve, reject) => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          resolve();
+        } catch (err) {
+          document.body.removeChild(ta);
+          reject(err);
+        }
+      });
+    }
+
+    function showToast(message, type = 'success', duration = 1800) {
+      let toast = document.getElementById('global-toast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'global-toast';
+        toast.style.position = 'fixed';
+        toast.style.bottom = '20px';
+        toast.style.right = '20px';
+        toast.style.padding = '12px 16px';
+        toast.style.borderRadius = '10px';
+        toast.style.fontWeight = '700';
+        toast.style.zIndex = '2500';
+        toast.style.boxShadow = '0 18px 40px rgba(0,0,0,0.35)';
+        toast.style.maxWidth = 'calc(100vw - 40px)';
+        toast.style.wordBreak = 'break-word';
+        document.body.appendChild(toast);
+      }
+      toast.textContent = message;
+      toast.style.background = type === 'error' ? '#ef4444' : '#10b981';
+      toast.style.color = '#fff';
+      toast.style.display = 'block';
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => {
+        toast.style.display = 'none';
+      }, duration);
+    }
+
+    
+
+    function insertAtCursor(el, value) {
+      const start = el.selectionStart || 0;
+      const end = el.selectionEnd || 0;
+      const current = el.value || '';
+      el.value = `${current.slice(0, start)}${value}${current.slice(end)}`;
+      el.selectionStart = el.selectionEnd = start + value.length;
+      el.focus();
+    }
+
     // Load all sheets
     async function loadAllSheets() {
       try {
@@ -2862,6 +3352,20 @@
           } catch (err) {
             console.log(`Could not load sheet: ${sheetName}`);
           }
+        }
+        
+        // Load Inventory sheet from oil management sheet
+        try {
+          const inventorySheetId = '1tbCZpRWmgHxJC2UT4_4Nwgz0iZ-7JP3eTbIHvHj3p5A';
+          const csvUrl = `https://docs.google.com/spreadsheets/d/${inventorySheetId}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('Inventory')}`;
+          const res = await fetch(csvUrl);
+          if (res.ok) {
+            const csvText = await res.text();
+            const rows = parseCSV(csvText);
+            sheetsData['Inventory'] = rows;
+          }
+        } catch (err) {
+          console.log('Could not load Inventory sheet');
         }
         
         // Load others sheet separately
@@ -3139,6 +3643,7 @@
           'balance': 'ميزان وتركيب',
           'ringRepair': 'تصليح الرنقات',
           'mechanical': 'خدمات ميكانيكية',
+          'inventoryManagement': 'إدارة المخزون',
           'staff_centers': 'مراكز الطلبات',
           'driver_status': 'جدول السائقين',
           'carwash': 'غسيل السيارات',
@@ -3174,7 +3679,7 @@
             openFullscreenIframe('https://portiers.netlify.app/', 'شيت التواير');
             break;
           case 'tireIncrease':
-            openFullscreenIframe('https://forfamilyr.vercel.app/', 'زيادات التواير');
+            openFullscreenIframe('https://portaragesystem1.vercel.app/', 'زيادات التواير');
             break;
           case 'tire_lop':
             renderLopInterface();
@@ -3190,6 +3695,9 @@
             break;
           case 'mechanical':
             renderMechanicalInterface();
+            break;
+          case 'inventoryManagement':
+            renderInventoryManagementInterface();
             break;
           case 'staff_centers':
             renderStaffInterface();
@@ -3222,8 +3730,10 @@
     // Render Battery Subscription Interface (was old "battery" service)
     function renderBatterySubscriptionInterface() {
       renderServiceWithDatalist('اشتراك بطارية', 'خدمات5', [0, 1, 2, 4, 5, 6], 
-        '<div class="info-box">في حال العميل يبي فحص بطارية: 10 د.ك تنخصم من سعر البطارية</div>');
+        '<div class="info-box">في حال العميل يبي فحص بطارية: 10 د.ك تنخصم من سعر البطارية</div>', 'batterySubscription');
     }
+
+    
 
     // Render Installments Interface
     function renderInstallmentsInterface() {
@@ -3634,12 +4144,12 @@
       const rows = window._driverStatusRows || [];
       if (window._driverStatusUnavailable) {
         const message = window._driverStatusUnavailableMessage || 'غير متوفر جدول السائقين لهذا الشهر، سيتم التحديث قريباً';
-        tbody.innerHTML = `<tr><td colspan="5" style="color:#fbbf24;padding:12px">${escapeHtml(message)}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" style="color:#fbbf24;padding:12px">${escapeHtml(message)}</td></tr>`;
         return;
       }
 
       if (rows.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="5" style="color:#999;padding:12px">لا توجد بيانات</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" style="color:#999;padding:12px">لا توجد بيانات</td></tr>';
         return;
       }
 
@@ -3664,7 +4174,7 @@
       });
 
       if (computed.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="5" style="color:#999;padding:12px">لا توجد نتائج مطابقة</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" style="color:#999;padding:12px">لا توجد نتائج مطابقة</td></tr>';
         return;
       }
 
@@ -3678,7 +4188,7 @@
 
         const headerRow = document.createElement('tr');
         headerRow.className = 'shift-group-row';
-        headerRow.innerHTML = `<td colspan="5">${escapeHtml(getShiftSectionTitle(groupKey, lang))}</td>`;
+        headerRow.innerHTML = `<td colspan="6">${escapeHtml(getShiftSectionTitle(groupKey, lang))}</td>`;
         tbody.appendChild(headerRow);
 
         const columns = getDriverColumnsRowLabels(lang);
@@ -3690,6 +4200,7 @@
           <td>${escapeHtml(columns.type)}</td>
           <td>${escapeHtml(columns.shift)}</td>
           <td class="export-hide">${escapeHtml(columns.status)}</td>
+          <td>${escapeHtml(columns.daysOff)}</td>
         `;
         tbody.appendChild(columnsRow);
 
@@ -3708,6 +4219,7 @@
             <td>${escapeHtml(typeDisplay || '-')}</td>
             <td>${escapeHtml(shiftDisplay)}</td>
             <td class="export-hide"><span class="status-badge ${problemText ? 'status-problem' : `status-${r.status.key}`}" ${problemText ? `data-problem="${escapeHtml(problemText)}"` : ''}>${statusLabel}</span></td>
+            <td>${daysOff}</td>
           `;
           tbody.appendChild(tr);
         });
@@ -3726,6 +4238,7 @@
           name: 'Driver Name',
           type: 'Type',
           shift: 'Shift Start',
+          daysOff: 'Days Off',
           status: 'Status'
         };
       }
@@ -3735,6 +4248,7 @@
         name: 'اسم السائق',
         type: 'النوع',
         shift: 'وقت بداية الدوام',
+        daysOff: 'أيام الإجازة',
         status: 'الحالة'
       };
     }
@@ -4521,7 +5035,7 @@
       contentArea.innerHTML = `
         <div class="form-section">
           <h3 class="section-title">اختيار الجهة</h3>
-          <div class="btn-grid" style="grid-template-columns: 1fr;">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option active" data-company="بورتراج">بورتراج</button>
           </div>
           <button id="toggleCompanies" class="btn-option" style="width: 100%; margin-top: 8px; background: #353535; border-color: #666;">
@@ -4544,12 +5058,12 @@
         <div id="towTypeSection" class="form-section hidden">
           <h3 class="section-title">نوع الونش</h3>
           <div class="btn-grid" id="towTypeButtons" style="grid-template-columns: 1fr;">
-            <div class="btn-grid" id="towTypeRow1" style="grid-template-columns: repeat(3, 1fr); gap: 6px;">
+            <div class="btn-grid" id="towTypeRow1" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px;">
               <button class="btn-option" data-type="normal">ونش عادي</button>
               <button class="btn-option" data-type="flatbed">ونش فل داون</button>
               <button class="btn-option" data-type="flatbedClose">ونش فل داون مصكر</button>
             </div>
-            <div class="btn-grid" id="towTypeRow2" style="grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 6px;">
+            <div class="btn-grid" id="towTypeRow2" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; margin-top: 6px;">
               <button class="btn-option" data-type="jetskiBaqi">جت سكي - بقي</button>
               <button class="btn-option" data-type="jetSki">قلص طراد</button>
             </div>
@@ -4557,7 +5071,7 @@
 
           <div id="qalsSizeSection" class="form-section hidden" style="margin-top: 12px;">
             <h3 class="section-title">قم باختيار حجم الطراد</h3>
-            <div class="btn-grid" style="grid-template-columns: repeat(2, 1fr); gap: 8px;">
+            <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px;">
               <button class="btn-option" data-qals-size="less27">قلص طراد (أقل من 27 قدم)</button>
               <button class="btn-option" data-qals-size="28plus">قلص طراد (28 قدم فما فوق)</button>
             </div>
@@ -4623,7 +5137,10 @@
         </div>
         
         <div id="towResultSection" class="data-table-container hidden">
-          <div class="table-header">نتيجة الحساب</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>نتيجة الحساب</span>
+            <button id="towCopyBtn" type="button" class="copy-btn-small" data-copy-service="tow">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -4731,6 +5248,23 @@
           updateTowLocations();
         };
       });
+
+      const towCopyBtn = document.getElementById('towCopyBtn');
+      if (towCopyBtn) {
+        towCopyBtn.addEventListener('click', async () => {
+          const copyText = getTowResultCopyText();
+          if (!copyText) {
+            showToast('لا يوجد نتيجة للنسخ', 'error');
+            return;
+          }
+          try {
+            await copyToClipboard(copyText);
+            showToast('تم النسخ ✅', 'success', 2200);
+          } catch (err) {
+            showToast('فشل النسخ تلقائياً', 'error');
+          }
+        });
+      }
     }
 
     // Render Driver Follow-up Interface (متابعة الطلبات)
@@ -5397,6 +5931,251 @@
       return null;
     }
 
+    function getTowResultCopyText() {
+      const from = formData.from || 'غير محدد';
+      const to = formData.to || 'غير محدد';
+      const towTypeLabels = {
+        normal: 'ونش عادي',
+        flatbed: 'ونش فل داون',
+        flatbedClose: 'ونش فل داون مصكر',
+        jetSki: 'قلص طراد',
+        jetskiBaqi: 'جت سكي - بقي'
+      };
+      const typeLabel = towTypeLabels[formData.towType] || 'ونش';
+      const rows = document.querySelectorAll('#towResultBody tr');
+      const totalLine = [...rows].find(row => row.innerText.includes('الإجمالي'));
+      const total = totalLine ? totalLine.querySelector('td:last-child').innerText.trim() : '';
+      const cancellation = getCancellationPrice(formData.from, formData.to, formData.towType, formData.qalsSize) || 'غير محدد';
+      const priceText = total || (rows[0] ? rows[0].querySelector('td:last-child').innerText.trim() : 'غير متوفر');
+      return normalizeCopyText(`رسوم النقل استاذي من ${from} إلى ${to} بقيمة ${priceText}.
+
+نوع الونش: ${typeLabel}.
+
+وفي حال إلغاء الطلب والفني بالطريق، أو القير ما يتبوش، أو لأي سبب آخر، تكون هناك رسوم إلغاء بقيمة ${cancellation} والباقي يرجع بحسابك خلال 3ايام عمل بنكيه `);
+    }
+
+    function getResultTableCopyText(tbodySelector, title = '') {
+      const tbody = document.querySelector(tbodySelector);
+      if (!tbody) return '';
+      const rows = [...tbody.querySelectorAll('tr')];
+      if (!rows.length) return '';
+      const textRows = rows.map(row => row.innerText.trim()).filter(Boolean);
+      return title ? `${title}\n${textRows.join('\n')}` : textRows.join('\n');
+    }
+
+    function getTableCellText(tbodySelector, rowIndex, cellIndex = -1) {
+      const tbody = document.querySelector(tbodySelector);
+      if (!tbody) return '';
+      const rows = [...tbody.querySelectorAll('tr')];
+      const row = rows[rowIndex];
+      if (!row) return '';
+      const cells = [...row.querySelectorAll('td,th')];
+      if (!cells.length) return '';
+      if (cellIndex < 0) cellIndex = cells.length - 1;
+      return cells[cellIndex] ? cells[cellIndex].innerText.trim() : '';
+    }
+
+    function normalizeCurrencyLabel(amount) {
+      if (!amount) return '';
+      return amount.replace(/د\.?ك/g, 'دك').trim();
+    }
+
+    function makeDkAmount(amount) {
+      if (!amount) return '';
+      if (amount === 'غير محدد') return amount;
+      return amount.endsWith('دك') ? amount : `${amount} دك`;
+    }
+
+    function normalizeCopyText(copyText) {
+      if (!copyText) return '';
+      let normalized = copyText.replace(/الطريق/g, 'الطريج');
+      const suffix = ' والباجي يرجع بحسابك خلال ٣ ايام عمل بنكيه';
+      if ((/رسوم الإلغاء|رسوم الالغاء/).test(normalized)
+          && !normalized.includes(suffix)
+          && !/يرجع بحسابك|يرد بحسابك|ورد بحسابك|يعود بحسابك/.test(normalized)) {
+        normalized = normalized.trim().replace(/[\.\s]*$/g, '');
+        normalized += suffix;
+      }
+      return normalized;
+    }
+
+    function getCopyTextForService(service) {
+      switch (service) {
+        case 'tow':
+          return getTowResultCopyText();
+        case 'batterySubscription':
+          return buildBatterySubscriptionCopyText();
+        case 'fuel':
+          return buildFuelCopyText();
+        case 'lockPortarage':
+          return buildLockPortarageCopyText();
+        case 'lockExternal':
+          return buildLockExternalCopyText();
+        case 'balance':
+          return buildBalanceCopyText();
+        case 'mech':
+          return buildMechanicalCopyText();
+        case 'puncture':
+          return buildPunctureCopyText();
+        default:
+          return '';
+      }
+    }
+
+    function buildBatterySubscriptionCopyText() {
+      const servicePriceRaw = getTableCellText('#serviceResultBody', 0, 1);
+      if (!servicePriceRaw) return '';
+      const servicePrice = normalizeCurrencyLabel(servicePriceRaw);
+      const area = formData.area || 'المنطقة غير محددة';
+      const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#serviceResultBody', 1, 1) || 'غير محدد'));
+      return normalizeCopyText(`رسوم اشتراك البطارية مع الفحص (${servicePrice}) في ${area}.
+
+وفي حال حبيت تبدل البطارية رسوم الـ${servicePrice} دك تنخصم من سعر البطارية.
+
+وفي حال إلغاء الطلب والفني بالطريج او المشكله من الدينمو او السلف رسوم الالغاء بقيمه ${cancellation} .`);
+    }
+
+    function buildFuelCopyText() {
+      const servicePriceRaw = getTableCellText('#fuelResultBody', 0, 1);
+      const fuelName = getTableCellText('#fuelResultBody', 1, 1);
+      const fuelPriceRaw = getTableCellText('#fuelResultBody', 2, 1);
+      const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#fuelResultBody', 4, 1) || 'غير محدد'));
+      const area = formData.area || 'المنطقة غير محددة';
+      if (!servicePriceRaw || !fuelName || !fuelPriceRaw) return '';
+      const servicePrice = normalizeCurrencyLabel(servicePriceRaw);
+      const fuelPrice = normalizeCurrencyLabel(fuelPriceRaw);
+      return normalizeCopyText(`متوفر  ${fuelName} بقيمة ${fuelPrice}.
+
+رسوم خدمة التوصيل إلى ${area} بقيمة ${servicePrice}.
+
+وفي حال إلغاء الطلب والفني بالطريج أو لأي سبب آخر، تكون رسوم الإلغاء بقيمة ${cancellation} .`);
+    }
+
+    function buildLockPortarageCopyText() {
+      const price = normalizeCurrencyLabel(getTableCellText('#lockPortarageBody', 0, 1));
+      const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#lockPortarageBody', 1, 1) || 'غير محدد'));
+      if (!price) return '';
+      return normalizeCopyText(`رسوم فتح القفل تكون بقيمة ${price}.
+
+وفي حال إلغاء الطلب والفني بالطريج، تكون رسوم الإلغاء ${cancellation}.`);
+    }
+
+    function buildLockExternalCopyText() {
+      const finalPrice = normalizeCurrencyLabel(getTableCellText('#lockExternalBody', 1, 1));
+      if (!finalPrice) return '';
+      return normalizeCopyText(`رسوم فتح القفل تكون بقيمة ${finalPrice}.
+
+وفي حال إلغاء الطلب والفني بالطريج، تكون رسوم الإلغاء نصف القيمة النهائية.`);
+    }
+
+    function buildBalanceCopyText() {
+      if (formData.tireSource === 'ours') {
+        const price = normalizeCurrencyLabel(getTableCellText('#balanceResultBody', 0, 1));
+        const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#balanceResultBody', 1, 1) || 'غير محدد'));
+        if (!price) return '';
+        return normalizeCopyText(`رسوم التوصيل والتركيب والميزان جدام البيت بقيمة ${price}.
+
+وفي حال إلغاء الطلب بسبب المقاس خطأ أو الرنق مكسور أو لأي سبب آخر، تكون رسوم الإلغاء بقيمة ${cancellation}.`);
+      }
+      const total = normalizeCurrencyLabel(getTableCellText('#balanceResultBody', 3, 1));
+      const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#balanceResultBody', 4, 1) || 'غير محدد'));
+      if (!total) return '';
+      return normalizeCopyText(`رسوم التركيب مع الميزان جدام البيت بقيمة ${total}.
+
+وفي حال إلغاء الطلب بسبب المقاس خطأ أو الرنق مكسور أو لأي سبب آخر، تكون رسوم الإلغاء بقيمة ${cancellation}.`);
+    }
+
+    function buildFluidServiceCopyText() {
+      const serviceNameMap = {
+        coolant: 'ماي الراديتر',
+        brakefluid: 'زيت بريك',
+        transmission: 'زيت سكان'
+      };
+      const serviceName = serviceNameMap[formData.mechanicalService];
+      if (!serviceName) return '';
+
+      const tbody = document.querySelector('#mechResultBody');
+      if (!tbody) return '';
+
+      const rows = [...tbody.querySelectorAll('tr')];
+      if (!rows.length) return '';
+
+      const brandRows = rows.filter((row, index) => index < rows.length - 1 && row.querySelectorAll('td').length >= 4);
+      if (!brandRows.length) return getResultTableCopyText('#mechResultBody', 'نتيجة الحساب');
+
+      const serviceFeeRaw = brandRows[0].querySelectorAll('td')[2].innerText.trim();
+      const serviceFee = normalizeCurrencyLabel(serviceFeeRaw);
+      const cancellationRow = rows[rows.length - 1].querySelectorAll('td');
+      const cancellationText = cancellationRow[3] ? normalizeCurrencyLabel(cancellationRow[3].innerText.trim()) : 'غير محدد';
+      const cancellation = makeDkAmount(cancellationText || 'غير محدد');
+
+      const multiple = brandRows.length > 1;
+      const brandLines = brandRows.map((row, index) => {
+        const cells = row.querySelectorAll('td');
+        let brandName = cells[0].innerText.trim();
+        brandName = brandName.replace(/\s*\(\d+\s*متوفرة\)$/i, '').trim();
+        const priceText = normalizeCurrencyLabel(cells[1].innerText.trim());
+        const prefix = multiple ? `${index + 1}- ` : '';
+        return `${prefix}متوفر ${serviceName} ماركه : ${brandName} سعر القطعه : ${priceText}`;
+      });
+      const serviceFeeText = serviceFee.endsWith('دك') ? serviceFee : `${serviceFee} دك`;
+
+      return normalizeCopyText(`${brandLines.join('\n')}
+رسوم خدمة التوصيل والتعبئة : ${serviceFeeText}
+في حال الغاء الطلب ،والفني بالطريج او تم الغاء الطلب لاي سبب من الاسباب في رسوم إلغاء بقيمه ${cancellation} والباحي يرد بحسابك من 24 ساعه الى 3 ايام عمل بنكيه`);
+    }
+
+    function buildMechanicalCopyText() {
+      if (formData.mechanicalService === 'coolant' || formData.mechanicalService === 'brakefluid' || formData.mechanicalService === 'transmission') {
+        return buildFluidServiceCopyText();
+      }
+      if (formData.mechanicalService !== 'inspection') {
+        return getResultTableCopyText('#mechResultBody', 'نتيجة الحساب');
+      }
+      const price = normalizeCurrencyLabel(getTableCellText('#mechResultBody', 0, 1));
+      const cancellation = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#mechResultBody', 1, 1) || 'غير محدد'));
+      if (!price) return '';
+      return normalizeCopyText(`رسوم فحص السيارة تكون بقيمة ${price}.
+
+وفي حال إلغاء الطلب والفني بالطريج، تكون رسوم الإلغاء ${cancellation}.`);
+    }
+
+    function buildPunctureCopyText() {
+      const externalPrice = normalizeCurrencyLabel(getTableCellText('#tireResultBody', 0, 1));
+      const externalCancel = makeDkAmount(normalizeCurrencyLabel(getTableCellText('#tireResultBody', 0, 2) || 'غير محدد'));
+      const internalPrice = normalizeCurrencyLabel(getTableCellText('#tireResultBody', 1, 1));
+      if (!externalPrice || !internalPrice) return '';
+      return normalizeCopyText(`رسوم خدمة البنشر استاذي تكون:
+- رقعة خارجية او تركيب سبير او تعبئة هواء: ${externalPrice}
+- رقعة داخلية: ${internalPrice}
+
+وفي حال إلغاء الطلب والفني بالطريج، أو التاير ما يتصلح، أو الرنق مكسور، أو السبير غير متوفر، أو لأي سبب آخر، تكون رسوم الإلغاء ${externalCancel} .`);
+    }
+
+    function attachResultCopyButton(buttonSelector) {
+      const btn = document.querySelector(buttonSelector);
+      if (!btn) return;
+      btn.addEventListener('click', async () => {
+        const copyService = btn.dataset.copyService;
+        const bodySelector = btn.getAttribute('data-copy-body');
+        const title = btn.getAttribute('data-copy-title') || '';
+        let copyText = copyService ? getCopyTextForService(copyService) : '';
+        if (!copyText && bodySelector) {
+          copyText = getResultTableCopyText(bodySelector, title);
+        }
+        if (!copyText.trim()) {
+          showToast('لا يوجد نص للنسخ', 'error');
+          return;
+        }
+        try {
+          await copyToClipboard(copyText);
+          showToast('تم النسخ ✅');
+        } catch (err) {
+          showToast('فشل النسخ تلقائياً', 'error');
+        }
+      });
+    }
+
     // Render Battery Install Interface
     function renderBatteryInstallInterface() {
       const contentArea = document.getElementById('contentArea');
@@ -5520,7 +6299,7 @@
         
         <div id="fuelTypeSection" class="form-section hidden">
           <h3 class="section-title">نوع البنزين</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-fuel="premium">بنزين ممتاز<br><small>(1.5 د.ك)</small></button>
             <button class="btn-option" data-fuel="special">بنزين خصوصي<br><small>(1.5 د.ك)</small></button>
             <button class="btn-option" data-fuel="ultra">بنزين الترا<br><small>(2.5 د.ك)</small></button>
@@ -5530,7 +6309,10 @@
         <!-- (تم نقل واجهة فتح القفل إلى خدمة منفصلة 'فتح قفل السيارة') -->
 
         <div id="fuelResultSection" class="data-table-container hidden">
-          <div class="table-header">نتيجة الحساب</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>نتيجة الحساب</span>
+            <button type="button" class="copy-btn-small" data-copy-body="#fuelResultBody" data-copy-title="نتيجة الحساب" data-copy-service="fuel">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -5549,6 +6331,7 @@
         </div>
       `;
       
+      attachResultCopyButton('[data-copy-body="#fuelResultBody"]');
       loadAreaOptionsDatalist('خدمات5', [0, 1, 2, 4, 5, 6], () => {
         document.getElementById('fuelTypeSection').classList.remove('hidden');
 
@@ -5744,7 +6527,10 @@
         </div>
         
         <div id="tireResultSection" class="data-table-container hidden">
-          <div class="table-header">أسعار خدمة البنشر</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>أسعار خدمة البنشر</span>
+            <button type="button" class="copy-btn-small" data-copy-service="puncture">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -5761,6 +6547,7 @@
         </div>
       `;
       
+      attachResultCopyButton('[data-copy-service="puncture"]');
       loadAreaOptionsDatalist('خدمات5', [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14], () => {
         calculatePuncturePrice();
       });
@@ -6571,7 +7358,10 @@
               <datalist id="areaOptions"></datalist>
             </div>
             <div id="lockPortarageResult" class="data-table-container hidden">
-              <div class="table-header">نتيجة فتح القفل - بورتراج</div>
+              <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                <span>نتيجة فتح القفل - بورتراج</span>
+                <button type="button" class="copy-btn-small" data-copy-body="#lockPortarageBody" data-copy-title="نتيجة فتح القفل - بورتراج" data-copy-service="lockPortarage">نسخ</button>
+              </div>
               <div class="table-scroll"><table class="data-table"><thead><tr><th>البيان</th><th>القيمة</th></tr></thead><tbody id="lockPortarageBody"></tbody></table></div>
             </div>
             <div class="warning-box" style="margin-top:8px;">يرجى التأكد من فني بورتراج انه يقدر يفتح باب السياره لنه ماعندنا امكانيه نفتح جميع السيارات</div>
@@ -6583,7 +7373,7 @@
               <input type="number" id="lockExternalPrice" class="form-control" placeholder="ضع سعر الفني هنا">
             </div>
             <div id="lockExternalNoteDisplay" class="info-box" style="margin-top:8px;">ملاحظة: للفنين الخارجين — قروب عثمان • Mr.LOCK</div>
-            <div id="lockExternalResult" class="data-table-container hidden"><div class="table-header">نتيجة فتح القفل - مورد خارجي</div><div class="table-scroll"><table class="data-table"><thead><tr><th>البيان</th><th>القيمة</th></tr></thead><tbody id="lockExternalBody"></tbody></table></div></div>
+            <div id="lockExternalResult" class="data-table-container hidden"><div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;"><span>نتيجة فتح القفل - مورد خارجي</span><button type="button" class="copy-btn-small" data-copy-body="#lockExternalBody" data-copy-title="نتيجة فتح القفل - مورد خارجي" data-copy-service="lockExternal">نسخ</button></div><div class="table-scroll"><table class="data-table"><thead><tr><th>البيان</th><th>القيمة</th></tr></thead><tbody id="lockExternalBody"></tbody></table></div></div>
           </div>
 
           <div id="lockFinalNotice" class="info-box hidden" style="margin-top:8px;"></div>
@@ -6591,6 +7381,9 @@
       `;
       // populate area options for this service from sheet 'فتح قفل'
       loadLockAreaOptionsDatalist();
+
+      attachResultCopyButton('[data-copy-body="#lockPortarageBody"]');
+      attachResultCopyButton('[data-copy-body="#lockExternalBody"]');
 
       // wire up buttons
       document.getElementById('lockProviderPortarage').onclick = () => {
@@ -6706,7 +7499,7 @@
       contentArea.innerHTML = `
         <div class="form-section">
           <h3 class="section-title">مصدر التواير</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(2, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-source="customer">من عند العميل</button>
             <button class="btn-option" data-source="ours">من عندنا</button>
           </div>
@@ -6728,7 +7521,10 @@
         </div>
         
         <div id="balanceResultSection" class="data-table-container hidden">
-          <div class="table-header">نتيجة الحساب</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>نتيجة الحساب</span>
+            <button type="button" class="copy-btn-small" data-copy-body="#balanceResultBody" data-copy-title="نتيجة الحساب" data-copy-service="balance">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -6745,6 +7541,7 @@
         </div>
       `;
       
+      attachResultCopyButton('[data-copy-body="#balanceResultBody"]');
       document.querySelectorAll('[data-source]').forEach(btn => {
         btn.onclick = () => {
           document.querySelectorAll('[data-source]').forEach(b => b.classList.remove('active'));
@@ -6880,7 +7677,7 @@
               <span style="color:#F2BC1B;">اسماء القروبات</span>
             </button>
           </h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(5, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" id="mechAppointmentsBtn">المواعيد</button>
             <button class="btn-option" data-mech="inspection">فحص السيارة</button>
             <button class="btn-option" data-mech="brakes">سفايف وديسكات</button>
@@ -6918,15 +7715,16 @@
         
         <div id="oilFilterSourceSection" class="form-section hidden">
           <h3 class="section-title">مصدر الزيت</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(2, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-oil-source="customer">من عند العميل</button>
             <button class="btn-option" data-oil-source="ours">من عندنا</button>
+            <button class="btn-option admin-only" data-action="inventoryManagement">Management Mechanics Stock</button>
           </div>
         </div>
 
         <div id="fuelpumpOriginSection" class="form-section hidden">
           <h3 class="section-title">منشأ السيارة</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-fuel-origin="german">ألماني</button>
             <button class="btn-option" data-fuel-origin="american">أمريكي</button>
             <button class="btn-option" data-fuel-origin="japanese">ياباني</button>
@@ -6935,12 +7733,12 @@
 
         <div id="fuelpumpTypeSection" class="form-section hidden">
           <h3 class="section-title">نوع المركبة</h3>
-          <div id="fuelpumpTypeButtons" class="btn-grid" style="grid-template-columns: repeat(3, 1fr);"></div>
+          <div id="fuelpumpTypeButtons" class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));"></div>
         </div>
         
         <div id="brakesOptionsSection" class="form-section hidden">
           <h3 class="section-title">خيارات سفايف وديسكات</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-brake-opt="tyres">تايرين</button>
             <button class="btn-option" data-brake-opt="four">4 تواير</button>
             <button class="btn-option" data-brake-opt="new_discs">ديسكات جديدة</button>
@@ -6950,7 +7748,7 @@
 
         <div id="brakesModeSection" class="form-section hidden">
           <h3 class="section-title">اختر النوع</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
             <button class="btn-option" data-brakes-mode="shafayef">سفايف فقط</button>
             <button class="btn-option" data-brakes-mode="discs">ديسكات فقط</button>
             <button class="btn-option" data-brakes-mode="both">سفايف وديسكات</button>
@@ -6975,7 +7773,10 @@
         </div>
         
         <div id="mechResultSection" class="data-table-container hidden">
-          <div class="table-header">نتيجة الحساب</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>نتيجة الحساب</span>
+            <button type="button" class="copy-btn-small" data-copy-body="#mechResultBody" data-copy-title="نتيجة الحساب" data-copy-service="mech">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -7026,6 +7827,8 @@
           </div>
         </div>
       `;
+      attachResultCopyButton('[data-copy-body="#mechResultBody"]');
+      updateAdminOnlyVisibility();
       
       // Service names mapping
       const serviceNames = {
@@ -7038,6 +7841,7 @@
         'coolant': 'ماي راديتر',
         'brakefluid': 'زيت بريك',
         'transmission': 'زيت سكان',
+        'inventoryManagement': 'إدارة المخزون',
         'fuelpump': 'طرمبه بنزين',
         'waterpump': 'طرمبه ماي',
         'gaysh': 'غايش',
@@ -7181,6 +7985,11 @@
           
           formData.mechanicalService = btn.dataset.mech;
           
+          if (formData.mechanicalService === 'inventoryManagement') {
+            renderInventoryManagementInterface();
+            return;
+          }
+          
           document.getElementById('mechResultSection').classList.add('hidden');
           document.getElementById('areaSelect').value = '';
           formData.area = null;
@@ -7203,17 +8012,22 @@
               oilBtn.onclick = () => {
                 document.querySelectorAll('[data-oil-source]').forEach(b => b.classList.remove('active'));
                 oilBtn.classList.add('active');
-                
+
                 formData.oilSource = oilBtn.dataset.oilSource;
-                
+
                 if (formData.oilSource === 'customer') {
                   // Show area selection and load data from columns 8-14
                   document.getElementById('mechAreaSection').classList.remove('hidden');
                   loadAreaOptionsDatalist('خدمات ميكانيكية', [8, 9, 10, 12, 13, 14], calculateMechanicalPrice);
                 } else if (formData.oilSource === 'ours') {
-                  // Render oil filter interface internally
-                  renderOilFilterInterface();
+                  // Redirect oil/filter "من عندنا" directly to the tire sheet
+                  openFullscreenIframe('https://portarageoils.netlify.app/', 'زيت وفلتر');
                 }
+              };
+            });
+            document.querySelectorAll('#oilFilterSourceSection [data-action="inventoryManagement"]').forEach(btn => {
+              btn.onclick = () => {
+                renderInventoryManagementInterface();
               };
             });
             
@@ -7323,7 +8137,7 @@
                     if (mode === 'shafayef') {
                       const container = document.createElement('div');
                       container.className = 'btn-grid';
-                      container.style.gridTemplateColumns = 'repeat(2, 1fr)';
+                      container.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
                       const tyresBtn = makeBtn('تايرين', 'tyres');
                       const fourBtn = makeBtn('4 تواير', 'four');
                       container.appendChild(tyresBtn);
@@ -7355,7 +8169,7 @@
                       // first: shafayef selection
                       const shContainer = document.createElement('div');
                       shContainer.className = 'btn-grid';
-                      shContainer.style.gridTemplateColumns = 'repeat(2, 1fr)';
+                      shContainer.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
                       const tyresBtn = makeBtn('تايرين', 'tyres');
                       const fourBtn = makeBtn('4 تواير', 'four');
                       shContainer.appendChild(tyresBtn);
@@ -7372,7 +8186,7 @@
                         // build discs container
                         const discsContainer = document.createElement('div');
                         discsContainer.className = 'btn-grid';
-                        discsContainer.style.gridTemplateColumns = 'repeat(2, 1fr)';
+                        discsContainer.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
                         const newDiscsBtn = makeBtn('ديسكات جديدة', 'new_discs');
                         const turnDiscsBtn = makeBtn('مخرطه ديسكات', 'discs_with_turn');
                         discsContainer.appendChild(newDiscsBtn);
@@ -7536,7 +8350,7 @@
                       // show cylinder choices
                       const cylContainer = document.createElement('div');
                       cylContainer.className = 'btn-grid';
-                      cylContainer.style.gridTemplateColumns = 'repeat(3, 1fr)';
+                      cylContainer.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
                       cylContainer.style.marginTop = '8px';
                       const options = [];
                       if (formData.type === 'salon') options.push('4','6');
@@ -7694,7 +8508,7 @@
                         if (formData.origin === 'german') {
                           const dualContainer = document.createElement('div');
                           dualContainer.className = 'btn-grid';
-                          dualContainer.style.gridTemplateColumns = 'repeat(2, 1fr)';
+                          dualContainer.style.gridTemplateColumns = 'repeat(auto-fit, minmax(140px, 1fr))';
                           dualContainer.style.marginTop = '8px';
                           
                           const normalBtn = document.createElement('button');
@@ -8034,7 +8848,7 @@
       document.getElementById('mechResultSection').classList.remove('hidden');
     }
 
-    function calculateFluidPrice() {
+    async function calculateFluidPrice() {
       if (!formData.area) return;
 
       const rows = sheetsData['خدمات5'];
@@ -8057,80 +8871,81 @@
         }
       }
 
-      // Determine service name and type
+      // Determine service name and type filter
       let serviceName = '';
       let typeFilter = '';
       if (formData.mechanicalService === 'coolant') {
         serviceName = 'ماي راديتر';
-        typeFilter = 'COOLANT';
+        typeFilter = 'Coolant';
       } else if (formData.mechanicalService === 'brakefluid') {
         serviceName = 'زيت بريك';
-        typeFilter = 'BREAK LIQUIDO';
+        typeFilter = 'brake oil';
       } else if (formData.mechanicalService === 'transmission') {
         serviceName = 'زيت سكان';
-        typeFilter = 'TRANSMISIONES';
+        typeFilter = 'transmission oil';
       }
 
       const tbody = document.getElementById('mechResultBody');
-      const noteDiv = document.getElementById('mechNote');
       const resultSection = document.getElementById('mechResultSection');
 
-      // Load brands from 'others' sheet - retry if not loaded
-      let brands = [];
-      const othersRows = sheetsData['others'];
-      
-      if (!othersRows) {
-        // If data not loaded, retry in a moment
-        setTimeout(() => {
-          calculateFluidPrice();
-        }, 500);
-        return;
+      async function refreshInventory() {
+        try {
+          const inventorySheetId = '1tbCZpRWmgHxJC2UT4_4Nwgz0iZ-7JP3eTbIHvHj3p5A';
+          const csvUrl = `https://docs.google.com/spreadsheets/d/${inventorySheetId}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('Inventory')}&_=${Date.now()}`;
+          const res = await fetch(csvUrl, { cache: 'no-store' });
+          if (!res.ok) return null;
+          const csvText = await res.text();
+          const rows = parseCSV(csvText);
+          sheetsData['Inventory'] = rows;
+          return rows;
+        } catch (e) {
+          return null;
+        }
       }
-      
-      if (othersRows) {
-        for (let i = 1; i < othersRows.length; i++) { // start from 1 to skip header
-          const row = othersRows[i];
-          if (row[1] === typeFilter) { // column B is type
-            let country = row[2] || ''; // column C
-            if (country === 'Spain') country = 'إسبانيا';
-            else if (country === 'Britain') country = 'بريطانيا';
-            else if (country === 'Cepsa') country = 'سيسبا';
-            else if (country === 'dukhum') country = 'داكهام';
-            const brand = row[0] || ''; // column A
-            const price = parseFloat(row[3]) || 0; // column D
-            if (brand && !isNaN(price)) {
-              brands.push({ brand, country, price });
-            }
+
+      let inventoryRows = sheetsData['Inventory'];
+      const refreshed = await refreshInventory();
+      if (Array.isArray(refreshed) && refreshed.length) inventoryRows = refreshed;
+
+      const brands = [];
+      if (inventoryRows && inventoryRows.length) {
+        for (let i = 1; i < inventoryRows.length; i++) {
+          const row = inventoryRows[i];
+          const brandRaw = (row[0] || '').toString().trim();
+          const partType = (row[2] || '').toString().trim().toLowerCase();
+          const quantity = toNumber(row[3]) || 0;
+          const price = toNumber(row[4]) || 0;
+          const typeMatch = typeFilter.toLowerCase();
+          if (!brandRaw || quantity <= 0) continue;
+          if (partType === typeMatch || partType.includes(typeMatch)) {
+            let displayBrand = brandRaw;
+            if (brandRaw.toLowerCase().includes('duckhams')) displayBrand = 'داكهامز بريطاني 🇬🇧';
+            brands.push({ brand: displayBrand, quantity, price });
           }
         }
       }
 
-      // Build table rows - only details, no headers
-      let tableHtml = '';
-      
-      if (brands.length > 0) {
-        brands.forEach(b => {
-          const total = basePrice + b.price;
-          tableHtml += `
+      function restoreDefaultHeader() {
+        const thead = resultSection.querySelector('thead');
+        if (thead) {
+          thead.innerHTML = `
             <tr>
-              <td>${b.brand} (${b.price.toFixed(2)} ${config.currency}) - رسوم خدمة التعبئه: ${basePrice.toFixed(2)} ${config.currency}</td>
-              <td class="highlight">${total.toFixed(2)} ${config.currency}</td>
+              <th>البيان</th>
+              <th>الإجمالى</th>
             </tr>
           `;
-        });
-        
-        // Add cancellation fee once at the bottom
-        tableHtml += `
-          <tr style="border-top: 1px solid #333; padding-top: 8px; margin-top: 8px;">
-            <td>رسوم الإلغاء</td>
-            <td>${cancellation}</td>
-          </tr>
-        `;
-      } else {
-        // If no brands, just show service price
-        tableHtml = `
+        }
+      }
+
+      if (!brands.length) {
+        restoreDefaultHeader();
+        tbody.innerHTML = `
           <tr>
-            <td>رسوم خدمة تعبئه ${serviceName}</td>
+            <td>لا يتوفر أي كمية لـ${escapeHtml(serviceName)} في المخزن</td>
+            <td class="highlight">-</td>
+          </tr>
+          <tr>
+            <td>رسوم الخدمة فقط</td>
             <td class="highlight">${basePrice.toFixed(2)} ${config.currency}</td>
           </tr>
           <tr>
@@ -8138,31 +8953,57 @@
             <td>${cancellation}</td>
           </tr>
         `;
+        updateMechResultNote();
+        resultSection.classList.remove('hidden');
+        return;
       }
 
-      tbody.innerHTML = tableHtml;
-
-      // Auto-expand the result container when there are multiple brands
-      if (brands.length > 1) {
-        resultSection.style.maxHeight = 'none';
-        resultSection.style.overflow = 'visible';
-        const tableScroll = resultSection.querySelector('.table-scroll');
-        if (tableScroll) {
-          tableScroll.style.maxHeight = 'none';
-          tableScroll.style.overflow = 'visible';
-        }
-      } else {
-        // Reset to normal for single brand or no brands
-        resultSection.style.maxHeight = '350px';
-        resultSection.style.overflow = 'hidden';
-        const tableScroll = resultSection.querySelector('.table-scroll');
-        if (tableScroll) {
-          tableScroll.style.maxHeight = '300px';
-          tableScroll.style.overflowY = 'auto';
-        }
+      const thead = resultSection.querySelector('thead');
+      if (thead) {
+        thead.innerHTML = `
+          <tr>
+            <th>البيان</th>
+            <th>سعر القطعة</th>
+            <th>رسوم الخدمة</th>
+            <th>الإجمالي</th>
+          </tr>
+        `;
       }
 
-      // Add note for coolant
+      let rowsHtml = '';
+      const serviceFee = parseFloat(basePrice) || 0;
+      brands.forEach(b => {
+        const piecePrice = Number.isFinite(b.price) ? b.price : 0;
+        const qtyDisplay = b.quantity > 0 ? ` (${b.quantity} متوفرة)` : ' (غير متوفر)';
+        const brandTotal = piecePrice + serviceFee;
+        rowsHtml += `
+          <tr>
+            <td>${escapeHtml(b.brand)}${qtyDisplay}</td>
+            <td>${piecePrice.toFixed(2)} ${config.currency}</td>
+            <td>${serviceFee.toFixed(2)} ${config.currency}</td>
+            <td class="highlight">${brandTotal.toFixed(2)} ${config.currency}</td>
+          </tr>
+        `;
+      });
+
+      rowsHtml += `
+        <tr>
+          <td>رسوم الإلغاء</td>
+          <td></td>
+          <td></td>
+          <td>${cancellation}</td>
+        </tr>
+      `;
+
+      tbody.innerHTML = rowsHtml;
+      resultSection.style.maxHeight = 'none';
+      resultSection.style.overflow = 'visible';
+      const tableScroll = resultSection.querySelector('.table-scroll');
+      if (tableScroll) {
+        tableScroll.style.maxHeight = 'none';
+        tableScroll.style.overflow = 'visible';
+      }
+
       updateMechResultNote();
       resultSection.classList.remove('hidden');
     }
@@ -8569,7 +9410,7 @@
       contentArea.innerHTML = `
         <div class="form-section">
           <h3 class="section-title">نوع الغسيل</h3>
-          <div class="btn-grid" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="btn-grid" style="grid-template-columns: repeat(4, 1fr); grid-auto-rows: auto; gap: 8px;">
             <button class="btn-option" data-wash="premium">غسيل ممتاز</button>
             <button class="btn-option" data-wash="special">غسيل خصوصي</button>
             <button class="btn-option" data-wash="ultra">غسيل ألترا</button>
@@ -8958,6 +9799,15 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         return mins === 0 ? `${displayHours} ${period}` : `${displayHours}:${String(mins).padStart(2, '0')} ${period}`;
       };
 
+      const formatWashDuration = (minutes) => {
+        if (!Number.isFinite(minutes)) return `${minutes} دقيقة`;
+        if (minutes === 60) return '1 ساعة';
+        if (minutes === 120) return 'ساعتين';
+        if (minutes === 180) return '3 ساعات';
+        // fallback to minutes
+        return `${minutes} دقيقة`;
+      };
+
       let workStartMinutes = 630; // 10:30 AM
       let workEndMinutes = 1320;  // 10:00 PM
 
@@ -9037,9 +9887,9 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         const appointmentMinutes = timeParts[0] * 60 + timeParts[1];
         
         let washDuration = 60;
-        const washType = apt.washType.toLowerCase();
+        const washType = (apt.washType || '').toString().toLowerCase();
         if (washType.includes('خصوصي')) washDuration = 120;
-        else if (washType.includes('الترا')) washDuration = 180;
+        else if (washType.includes('الترا') || washType.includes('ألترا') || washType.includes('ultra')) washDuration = 180;
         
         appointments.push({
           start: appointmentMinutes,
@@ -9160,7 +10010,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
             const startTime = formatTimeSimple(slot.start);
             // show latest allowed START time (slot.latestStart) as the window end
             const endTime = formatTimeSimple(slot.latestStart);
-            ranges.push(`من ${startTime} إلى ${endTime}`);
+            ranges.push(`من ${startTime} إلى ${endTime}`); 
           });
 
           return ranges.join(' • وأيضاً ');
@@ -9232,9 +10082,9 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
           const displayTime = `${displayHours}:${minutes.toString().padStart(2, '0')} ${period}`;
           
           let washDuration = 60;
-          const washType = apt.washType.toLowerCase();
+          const washType = (apt.washType || '').toString().toLowerCase();
           if (washType.includes('خصوصي')) washDuration = 120;
-          else if (washType.includes('الترا')) washDuration = 180;
+          else if (washType.includes('الترا') || washType.includes('ألترا') || washType.includes('ultra')) washDuration = 180;
           
           const startMinutes = timeParts[0] * 60 + timeParts[1];
           const endMinutes = startMinutes + washDuration;
@@ -9303,7 +10153,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
               <td>${apt.customerName || 'غير محدد'}</td>
               <td style="direction: ltr; text-align: center;">${apt.phone || '-'}</td>
               <td>${apt.location || 'غير محدد'}</td>
-              <td style="font-size: 10px; color: #999;">${displayTime} - ${endDisplayTime}<br>(${washDuration} دقيقة)</td>
+              <td style="font-size: 10px; color: #999;">${displayTime} - ${endDisplayTime}<br>(${formatWashDuration(washDuration)})</td>
               <td>${paymentStatus}</td>
             </tr>
           `;
@@ -9993,6 +10843,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
           updateInsuranceSuggestions(query);
         }
         
+        
         searchTimeout = setTimeout(() => {
           if (query.length >= 2) {
             searchInsurance(query);
@@ -10104,7 +10955,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         if (!area) {
           document.getElementById('protResult').classList.add('hidden');
           return;
+
         }
+
+
         // Automatically choose destination to 'شويخ'
         const dest = 'شويخ';
         // compute price using portarage normal tow routes
@@ -10252,20 +11106,22 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       const areaDatalist = document.getElementById('ringRegionOptions');
       const areaInput = document.getElementById('ringRegionSelect');
       const sheetName = 'portarage towtruk';
-      const cols = [6,4,3, 6,1,0];
-      if (!sheetsData[sheetName]) {
+      // Read options from column C (index 2) of the 'portarage towtruk' sheet
+      if (!sheetsData || !sheetsData[sheetName]) {
         areaDatalist.innerHTML = '<option value="">...جارٍ التحميل</option>';
         setTimeout(loadRingRegionOptions, 300);
         return;
       }
+
       const rows = sheetsData[sheetName];
       const areas = [];
       for (let i = 2; i < rows.length; i++) {
         const row = rows[i];
-        cols.forEach((colIndex, idx) => {
-          if (idx % 3 === 0 && row[colIndex]) areas.push(row[colIndex]);
-        });
+        if (!row) continue;
+        const val = row[2]; // Column C
+        if (val && val.toString().trim()) areas.push(val.toString().trim());
       }
+
       const unique = [...new Set(areas)].filter(Boolean);
       areaDatalist.innerHTML = unique.map(a => `<option value="${a}"></option>`).join('');
       if (areaInput) areaInput.value = '';
@@ -10558,7 +11414,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     }
 
     // Generic Service Interface with Datalist
-    function renderServiceWithDatalist(title, sheetName, columns, note = '') {
+    function renderServiceWithDatalist(title, sheetName, columns, note = '', copyService = '') {
       const contentArea = document.getElementById('contentArea');
       contentArea.innerHTML = `
         <div class="form-section full-width">
@@ -10571,7 +11427,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         </div>
         
         <div id="serviceResultSection" class="data-table-container hidden">
-          <div class="table-header">${title}</div>
+          <div class="table-header" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <span>${title}</span>
+            <button type="button" class="copy-btn-small" data-copy-body="#serviceResultBody" data-copy-title="${title}" data-copy-service="${copyService}">نسخ</button>
+          </div>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
@@ -10587,6 +11446,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         </div>
       `;
       
+      attachResultCopyButton('[data-copy-body="#serviceResultBody"]');
       loadAreaOptionsDatalist(sheetName, columns, () => {
         calculateServicePrice(sheetName, columns);
       });
@@ -10794,17 +11654,19 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         <div class="form-section full-width">
           <h3 class="section-title">الاشتراك السنوي</h3>
           
-          <div class="btn-grid" style="grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px;">
-            <button class="btn-option" data-subscription="individual" style="padding: 16px; text-align: center; line-height: 1.5;">
+          <div class="btn-grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px;">
+            <div style="padding: 16px; text-align: center; line-height: 1.5; background: #1f1f1f; border: 1px solid rgba(242, 188, 27, 0.35); border-radius: 8px;">
               <div style="font-size: 16px; font-weight: 700; margin-bottom: 4px;">🚗</div>
               <div style="font-size: 14px; font-weight: 700;">الاشتراك الفردي</div>
               <div style="font-size: 12px; color: #999; margin-top: 6px;">سيارة واحدة</div>
-            </button>
-            <button class="btn-option" data-subscription="family" style="padding: 16px; text-align: center; line-height: 1.5;">
+              <div style="font-size: 18px; font-weight: 700; color: #F2BC1B; margin-top: 8px;">15 د.ك</div>
+            </div>
+            <div style="padding: 16px; text-align: center; line-height: 1.5; background: #1f1f1f; border: 1px solid rgba(242, 188, 27, 0.35); border-radius: 8px;">
               <div style="font-size: 16px; font-weight: 700; margin-bottom: 4px;">👨‍👩‍👧‍👦</div>
               <div style="font-size: 14px; font-weight: 700;">الاشتراك العائلي</div>
               <div style="font-size: 12px; color: #999; margin-top: 6px;">3 سيارات</div>
-            </button>
+              <div style="font-size: 18px; font-weight: 700; color: #F2BC1B; margin-top: 8px;">40 د.ك</div>
+            </div>
           </div>
           
           <div style="display: flex; gap: 8px; margin-bottom: 16px;">
@@ -10821,8 +11683,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         
         <div id="termsModal" class="modal-overlay hidden">
           <div class="modal" style="max-height: 80vh; overflow-y: auto;">
-            <div style="display:flex; gap:8px; align-items:center; justify-content:flex-end;">
-              <button id="termsCopyBtn" type="button" class="btn-outline" aria-label="نسخ" title="نسخ النص">📋</button>
+            <div style="display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-bottom:16px;">
+              <button id="termsCopyBtn" type="button" class="btn-outline" aria-label="نسخ" title="نسخ النص" style="padding: 10px 16px; display: flex; align-items: center; gap: 6px; font-weight: 600; background: #F2BC1B; color: #000; border: none;">
+                📋 نسخ
+              </button>
               <button type="button" class="modal-close" aria-label="إغلاق">×</button>
             </div>
             <h3 style="color: #F2BC1B; text-align: center; margin-bottom: 16px;">شروط وأحكام الاشتراك السنوي</h3>
@@ -10859,7 +11723,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
               <div style="margin-bottom: 8px;">22- الامتثال للشروط - كمستخدم لخدمات شركة بورتراج للجر والمساعدة للمركبات على الطريق وبقبول هذا العرض، يوافق المشترك على الامتثال لشروط وأحكام شركة بورتراج للجر والمساعدة للمركبات على الطريق.</div>
             </div>
             <div style="display:flex;gap:8px;margin-top:16px;">
-              <button id="termsCopyBottomBtn" type="button" class="btn-outline">نسخ</button>
+              <button id="termsCopyBottomBtn" type="button" class="btn-outline" style="padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 600; background: #F2BC1B; color: #000; border: none; flex: 1;">📋 نسخ</button>
               <button id="termsCloseBtn" class="btn-primary" style="flex:1;">إغلاق</button>
             </div>
           </div>
@@ -10867,8 +11731,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         
         <div id="detailsModal" class="modal-overlay hidden">
           <div class="modal" style="max-height: 80vh; overflow-y: auto;">
-            <div style="display:flex; gap:8px; align-items:center; justify-content:flex-end;">
-              <button id="detailsCopyBtn" type="button" class="btn-outline" aria-label="نسخ" title="نسخ النص">📋</button>
+            <div style="display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-bottom:16px;">
+              <button id="detailsCopyBtn" type="button" class="btn-outline" aria-label="نسخ" title="نسخ النص" style="padding: 10px 16px; display: flex; align-items: center; gap: 6px; font-weight: 600; background: #F2BC1B; color: #000; border: none;">
+                📋 نسخ
+              </button>
               <button type="button" class="modal-close" aria-label="إغلاق">×</button>
             </div>
             <h3 style="color: #F2BC1B; text-align: center; margin-bottom: 16px;">تفاصيل الاشتراك السنوي</h3>
@@ -10919,7 +11785,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
               </div>
             </div>
             <div style="display:flex;gap:8px;margin-top:16px;">
-              <button id="detailsCopyBottomBtn" type="button" class="btn-outline">نسخ</button>
+              <button id="detailsCopyBottomBtn" type="button" class="btn-outline" style="padding: 10px 16px; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 600; background: #F2BC1B; color: #000; border: none; flex: 1;">📋 نسخ</button>
               <button id="detailsCloseBtn" class="btn-primary" style="flex:1;">إغلاق</button>
             </div>
           </div>
@@ -10967,25 +11833,6 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       if (termsCopyBottom) termsCopyBottom.onclick = () => doCopy('termsContent');
       if (detailsCopyTop) detailsCopyTop.onclick = () => doCopy('detailsContent');
       if (detailsCopyBottom) detailsCopyBottom.onclick = () => doCopy('detailsContent');
-
-      // Handle subscription selection
-      document.querySelectorAll('[data-subscription]').forEach(btn => {
-        btn.onclick = () => {
-          const subType = btn.dataset.subscription;
-          let url = '';
-          
-          if (subType === 'individual') {
-            url = 'https://subs-portarage.com/product/yamVB9PmR4';
-          } else if (subType === 'family') {
-            url = 'https://subs-portarage.com/product/oYvREz8MJE';
-          }
-          
-          if (url) {
-            // Open in new window
-            window.open(url, '_blank');
-          }
-        };
-      });
     }
 
     // Ensure and open the Groups Modal without replacing existing UI
@@ -11802,25 +12649,27 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     }
 
     const BATTERY_DRIVER_COLUMN_CONFIGS = [
-      { label: 'dattaram+niyas', fkIndex: 7, mIndex: 8 },
-      { label: 'hari+roxy', fkIndex: 9, mIndex: 10 },
-      { label: 'GUFRAN', fkIndex: 11, mIndex: 12 },
-      { label: 'riesh+kesavan', fkIndex: 13, mIndex: 14 },
-      { label: 'sanidu', fkIndex: 15, mIndex: 16 },
-      { label: 'mortada+irfan', fkIndex: 17, mIndex: 18 },
-      { label: 'Ganesh', fkIndex: 19, mIndex: 20 },
-      { label: 'Albert', fkIndex: 21, mIndex: 22 },
-      { label: 'Lakshman', fkIndex: 23, mIndex: 24 },
-      { label: 'Mayura', fkIndex: 25, mIndex: 26 },
-      { label: 'bala', fkIndex: 27, mIndex: 28 },
-      { label: 'santheel', fkIndex: 29, mIndex: 30 },
-      { label: 'ARVENTH', fkIndex: 31, mIndex: 32 },
-      { label: 'yusuf & rahimah allah', fkIndex: 33, mIndex: 34 },
-      { label: 'ali and Mohammed', fkIndex: 35, mIndex: 36 },
-      { label: 'Sayid and Ramos', fkIndex: 37, mIndex: 38 },
-      { label: 'Durga Prasad', fkIndex: 39, mIndex: 40 },
-      { label: 'sinjiwah', fkIndex: 41, mIndex: 42 },
-      { label: 'driver19', fkIndex: 43, mIndex: 44 }
+      { label: 'Gufran', fkIndex: 7, mIndex: 8 },
+      { label: 'dattaram+kesavan', fkIndex: 9, mIndex: 10 },
+      { label: 'sanidu+niyas', fkIndex: 11, mIndex: 12 },
+      { label: 'mortada', fkIndex: 13, mIndex: 14 },
+      { label: 'bala', fkIndex: 15, mIndex: 16 },
+      { label: 'Lakshman', fkIndex: 17, mIndex: 18 },
+      { label: 'sanjeewa', fkIndex: 19, mIndex: 20 },
+      { label: 'supun', fkIndex: 21, mIndex: 22 },
+      { label: 'patel', fkIndex: 23, mIndex: 24 },
+      { label: 'ruchira', fkIndex: 25, mIndex: 26 },
+      { label: 'harshan', fkIndex: 27, mIndex: 28 },
+      { label: 'waji', fkIndex: 29, mIndex: 30 },
+      { label: 'irfan', fkIndex: 31, mIndex: 32 },
+      { label: 'hari+rangan', fkIndex: 33, mIndex: 34 },
+      { label: 'senthil', fkIndex: 35, mIndex: 36 },
+      { label: 'durga', fkIndex: 37, mIndex: 38 },
+      { label: 'albert', fkIndex: 39, mIndex: 40 },
+      { label: 'santo', fkIndex: 41, mIndex: 42 },
+      { label: 'Ali', fkIndex: 43, mIndex: 44 },
+      { label: 'rahimah allah', fkIndex: 45, mIndex: 46 },
+      { label: 'mohammad', fkIndex: 47, mIndex: 48 }
     ];
 
     function getDriverColumnGroups() {
@@ -12170,7 +13019,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       'Century': { country: 'صينية', warranty: { default: 'سنة' }, dealer: 'الغانم' },
       'Yuasa': { country: 'يابانية', warranty: { default: 'سنتان' }, dealer: 'الفهد إنترناشيونال' },
       'Exide': { country: 'أمريكية', warranty: { default: 'سنة' }, dealer: 'الغانم' },
-      'موتوركرافت': { country: 'أمريكية', warranty: { default: '3 سنوات', special: { '95AGM': 'سنتين', 'DA100': 'سنتين' } }, dealer: 'فورد الغانم' },
+      'موتر كرافت': { country: 'أمريكية', warranty: { default: '3 سنوات', special: { '95AGM': 'سنتين', 'DA100': 'سنتين' } }, dealer: 'فورد الغانم' },
       'فارتا': { country: 'ألمانية', warranty: { default: 'سنة' }, dealer: 'الفتو انترنتشلن' },
       'هانكوك': { country: 'كوريه', warranty: { default: 'سنة' }, dealer: 'الفتو انترنتشلن' },
       'بوستر': { country: 'صينية', warranty: { default: 'سنة' }, dealer: 'افتخار' },
@@ -12191,7 +13040,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     function normalizeBrandName(brand) {
       if (!brand) return '';
       const upperBrand = brand.toUpperCase().trim();
-      if (upperBrand.includes('MOTER CRAFT') || upperBrand.includes('MOTORCRAFT')) return 'موتوركرافت';
+      if (upperBrand.includes('MOTER CRAFT') || upperBrand.includes('MOTORCRAFT')) return 'موتر كرافت';
       if (upperBrand.includes('MOTO RAFT') || upperBrand.includes('MOTORAFT')) return 'موتو رفت';
       if (upperBrand.includes('VARTA')) return 'فارتا';
       if (upperBrand.includes('HANKOOK')) return 'هانكوك';
@@ -12208,7 +13057,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     function getWarranty(brand, size) {
       const normalizedBrand = normalizeBrandName(brand);
       const info = getBrandInfo(brand);
-      if ((normalizedBrand === 'موتوركرافت' || normalizedBrand === 'Motorcraft') && info.warranty.special && info.warranty.special[size]) {
+      if ((normalizedBrand === 'موتر كرافت' || normalizedBrand === 'MOTER CRAFT') && info.warranty.special && info.warranty.special[size]) {
         return info.warranty.special[size];
       }
       return info.warranty.default;
@@ -12216,7 +13065,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
 
     function getArabicBrandName(brand) {
       const normalized = normalizeBrandName(brand);
-      if (normalized === 'موتوركرافت') return 'موتوركرافت';
+      if (normalized === 'موتر كرافت') return 'موتر كرافت';
       if (normalized === 'موتو رفت') return 'موتو رفت';
       if (normalized === 'فارتا') return 'فارتا';
       if (normalized === 'هانكوك') return 'هانكوك';
@@ -12229,28 +13078,27 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     }
 
     const BATTERY_DRIVER_MAP = {
-      'dattaram+niyas': 'نياز-داترام',
-      'muthu': 'موتو',
-      'ganesh': 'جانيش',
-      'riesh+kesavan': 'اريش-كيسافان',
       'gufran': 'غفران',
-      'edeson alpert': 'إيديسون ألبرت',
-      'hari+roxy': 'هاري و روكسي',
-      'irfan': 'عرفان',
-      'albert': 'ألبرت',
-      'lakshman': 'لاكشمان',
-      'santheel': 'سانتيل',
-      'arventh': 'أرفنت',
-      'sanidu': 'سانيدو',
-      'mortada+irfan': 'مرتضى و عرفان',
-      'mayura': 'مايورا',
-      'yusuf & rahimah allah': 'يوسف و رحمة الله',
-      'ali and sayed': 'علي وسيد',
-      'ali and mohammed': 'علي ومحمد',
-      'sayid and ramos': 'سيد ورامو',
+      'dattaram+kesavan': 'داترام و كيسافان',
+      'sanidu+niyas': 'سانيدو و نياز',
+      'mortada': 'مرتضى',
       'bala': 'بالا',
-      'durga prasad': 'دورجا براساد',
-      'sinjiwah': 'سينجيا'
+      'lakshman': 'لاكشمان',
+      'sanjeewa': 'سانجيوا',
+      'supun': 'سوبون',
+      'patel': 'باتيل',
+      'ruchira': 'روتشيرا',
+      'harshan': 'هارشان',
+      'waji': 'واجي',
+      'irfan': 'عرفان',
+      'hari+rangan': 'هاري و رانجان',
+      'senthil': 'سنتيل',
+      'durga': 'دورجا',
+      'albert': 'ألبرت',
+      'santo': 'سانتو',
+      'ali': 'علي',
+      'rahimah allah': 'رحمة الله',
+      'mohammad': 'محمد'
     };
 
     function getDriverName(raw) {
@@ -12293,11 +13141,11 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       const salePrice = (row[4] || row[3] || '').trim() || 'سعر غير محدد';
       const brandKey = brand.toUpperCase();
       const sizeKey = size.toUpperCase();
-      if (brandKey.includes('MOTORCRAFT')) {
+      if (brandKey.includes('MOTER CRAFT')) {
         if (sizeKey.includes('DA100') || sizeKey.includes('95AGM')) {
-          return `متوفرة بطارية موتر كرافت امريكيه 🇺🇸 كفالتها سنتين على الوكيل الفتو انترنتشلن سعرها ${salePrice} دك`;
+          return `متوفرة بطارية موتر كرافت امريكيه 🇺🇸 كفالتها سنتين على الوكيل فورد الغانم سعرها ${salePrice} دك`;
         }
-        return `متوفرة بطارية موتر كرافت امريكيه 🇺🇸 كفالتها 3 سنوات على الوكيل الفتو انترنتشلن السعر مع رسوم التركيب ${salePrice} دك`;
+        return `متوفرة بطارية موتر كرافت امريكيه 🇺🇸 كفالتها 3 سنوات على الوكيل فورد الغانم السعر مع رسوم التركيب ${salePrice} دك`;
       }
       if (brandKey.includes('VARTA')) {
         return `متوفرة بطارية فارتا المانيه 🇩🇪 كفالتها سنه على الوكيل الفتو انترنشلن السعر مع رسوم التركيب ${salePrice} دك`;
@@ -12385,6 +13233,8 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     let oilFilter_selectedViscosity = '';
     let oilFilter_selectedOil = null;
     let oilFilter_currentStep = 'main';
+    let oilFilter_dataLoaded = false;
+    let oilFilter_refreshInterval = null;
 
     function renderOilFilterInterface() {
       oilFilter_currentStep = 'main';
@@ -12392,9 +13242,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       contentArea.innerHTML = `
         <div class="form-section full-width">
           <h3 class="section-title">زيت وفلتر</h3>
-          <div class="service-options">
+          <div class="oil-service-options" style="display:flex;gap:10px;flex-wrap:nowrap;align-items:center;">
             <button class="btn-option" data-action="carlist">قائمة السيارات</button>
             <button class="btn-option" data-action="manual">الحاسبة اليدوية</button>
+            <button class="btn-option" data-action="admin">ل ابيع</button>
           </div>
         </div>
       `;
@@ -12405,6 +13256,10 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
             oilFilter_showCarList();
           } else if (btn.dataset.action === 'manual') {
             oilFilter_showManualCalculator();
+          } else if (btn.dataset.action === 'admin') {
+            window.open('https://portarageoils.netlify.app/', '_blank');
+          } else if (btn.dataset.action === 'inventoryManagement') {
+            renderInventoryManagementInterface();
           }
         };
       });
@@ -12412,61 +13267,719 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       oilFilter_loadData();
     }
 
+    async function renderInventoryManagementInterface() {
+      const contentArea = document.getElementById('contentArea');
+      contentArea.innerHTML = `
+        <div class="form-section full-width inventory-management-dashboard">
+          <div class="inventory-header">
+            <div style="display:flex;align-items:center;gap:16px;flex:1;flex-wrap:wrap;">
+              <h3 class="section-title">Management Mechanics Stock</h3>
+              <button class="btn-secondary btn-clear-filters hidden" type="button" style="padding:6px 12px;font-size:12px;">Clear All</button>
+            </div>
+            <button class="btn-back compact" onclick="renderOilFilterInterface()">← Back</button>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div class="inventory-tab-bar">
+              <button class="btn-option admin-only active" data-inventory-tab="oils">Available Oils</button>
+              <button class="btn-option admin-only" data-inventory-tab="inventory">Inventory</button>
+              <button class="btn-option admin-only" data-inventory-tab="transactions">Transactions</button>
+              <button id="btnMonthlyAnalysis" class="btn-option admin-only" data-inventory-tab="monthly">Monthly Analysis</button>
+            </div>
+          </div>
+          <div id="inventoryTabContent" class="inventory-tab-content"></div>
+        </div>
+      `;
+
+      document.querySelectorAll('[data-inventory-tab]').forEach(btn => {
+        btn.onclick = async () => {
+          document.querySelectorAll('[data-inventory-tab]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const target = btn.dataset.inventoryTab;
+          if (target === 'monthly') {
+            let sheets;
+            try {
+              sheets = await loadInventoryManagementSheets();
+            } catch (error) {
+              const container = document.getElementById('inventoryTabContent');
+              if (container) container.innerHTML = `<p style="color:#f88;padding:16px;">${escapeHtml(error.message)}</p>`;
+              return;
+            }
+            renderInventoryMonthlyAnalysis(sheets);
+          } else {
+            await renderInventoryTab(target);
+          }
+        };
+      });
+
+      updateAdminOnlyVisibility();
+      const monthlyBtn = document.getElementById('btnMonthlyAnalysis');
+      if (monthlyBtn) {
+        monthlyBtn.onclick = async () => {
+          let sheets;
+          try {
+            sheets = await loadInventoryManagementSheets();
+          } catch (error) {
+            const container = document.getElementById('inventoryTabContent');
+            if (container) {
+              container.innerHTML = `<p style="color:#f88;padding:16px;">${escapeHtml(error.message)}</p>`;
+            }
+            return;
+          }
+          renderInventoryMonthlyAnalysis(sheets);
+        };
+      }
+      await renderInventoryTab('oils');
+    }
+
+    function updateAdminOnlyVisibility() {
+      const isAdmin = currentUserRole === 'Admin';
+      document.querySelectorAll('.admin-only').forEach(el => {
+        el.style.display = isAdmin ? 'flex' : 'none';
+      });
+    }
+
+    async function loadInventoryManagementSheets() {
+      const sheetId = '1tbCZpRWmgHxJC2UT4_4Nwgz0iZ-7JP3eTbIHvHj3p5A';
+      const sheets = ['Oils', 'Inventory', 'Transactions', 'Snapshots'];
+      const result = {};
+      for (const sheet of sheets) {
+        const csvUrl = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(sheet)}&_=${Date.now()}`;
+        const res = await fetch(csvUrl, { cache: 'no-store' });
+        if (!res.ok) {
+          throw new Error(`فشل تحميل شيت ${sheet}`);
+        }
+        const text = await res.text();
+        result[sheet] = parseCSV(text);
+      }
+      return result;
+    }
+
+    async function renderInventoryTab(tab) {
+      const container = document.getElementById('inventoryTabContent');
+      if (!container) return;
+      container.innerHTML = '<p style="color:#999;padding:16px;">جاري تحميل البيانات...</p>';
+
+      let sheets;
+      try {
+        sheets = await loadInventoryManagementSheets();
+      } catch (error) {
+        container.innerHTML = `<p style="color:#f88;padding:16px;">${escapeHtml(error.message)}</p>`;
+        return;
+      }
+
+      if (tab === 'oils') {
+        container.innerHTML = buildTableHtml(sheets['Oils'], ['Brand','Viscosity','Price','Country','Available Quantity'], [0,1,2,4,5], 'inventory');
+      } else if (tab === 'inventory') {
+        container.innerHTML = buildTableHtml(sheets['Inventory'], ['Brand','Part Number / Serial','Part Type','Available Quantity','Price'], [0,1,2,3,4], 'inventory');
+      } else if (tab === 'transactions') {
+        container.innerHTML = buildTableHtml(sheets['Transactions'], ['Date','Brand','Serial','Part Type','Qty Change','Type','Month','QR'], [0,1,2,3,4,5,6,7], 'inventory');
+      }
+      // attach advanced filters for the generated table
+      attachAdvancedTableFilters(container);
+    }
+
+    function renderInventoryMonthlyAnalysis(sheets, selectedMonth = null) {
+      const container = document.getElementById('inventoryTabContent');
+      if (!container) return;
+
+      const months = getUniqueMonthLabels(sheets['Transactions'] || [], 6);
+      if (!months.length) {
+        container.innerHTML = '<p style="color:#999;padding:16px;">No transaction months found.</p>';
+        return;
+      }
+
+      const monthOptions = months.map(month => `<option value="${escapeHtml(month)}"${month === selectedMonth ? ' selected' : ''}>${escapeHtml(month)}</option>`).join('');
+      const selected = selectedMonth || months[0];
+      const reportOptions = getMonthlyReportOptions();
+      const reportButtons = reportOptions.map(option => `<button type="button" class="btn-secondary btn-small monthly-report-option" data-report-key="${escapeHtml(option.key)}" style="padding:6px 10px;font-size:12px;white-space:nowrap;">${escapeHtml(option.label)}</button>`).join('');
+
+      container.innerHTML = `
+        <div class="form-section full-width">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <span style="display:inline-block;padding:6px 10px;background:#F2BC1B;color:#000;border-radius:6px;font-weight:700;">Monthly Analysis</span>
+              <label style="display:flex;align-items:center;gap:8px;white-space:nowrap;">
+                Month:
+                <select id="inventoryMonthSelect" class="form-control" style="min-width:180px;max-width:240px;">${monthOptions}</select>
+              </label>
+            </div>
+          </div>
+          <div id="monthlyReportPicker" style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <span style="color:#ccc;font-size:13px;">Select quick report:</span>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">${reportButtons}</div>
+          </div>
+          <div id="monthlyAnalysisSummary" style="margin-top:16px;color:#ccc;font-size:13px;"></div>
+          <div id="monthlyAnalysisTables" style="margin-top:18px;"></div>
+        </div>
+      `;
+
+      const monthSelect = document.getElementById('inventoryMonthSelect');
+      if (monthSelect) {
+        monthSelect.addEventListener('change', () => {
+          const activeReport = container.querySelector('.monthly-report-option.active');
+          const activeKey = activeReport?.dataset.reportKey || reportOptions[0]?.key || 'oils';
+          renderInventoryMonthlyAnalysisForMonth(sheets, monthSelect.value, activeKey);
+        });
+      }
+
+      const reportButtonsEls = Array.from(container.querySelectorAll('.monthly-report-option'));
+      reportButtonsEls.forEach(btn => {
+        btn.addEventListener('click', () => {
+          reportButtonsEls.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const reportKey = btn.dataset.reportKey;
+          renderInventoryMonthlyAnalysisForMonth(sheets, selected, reportKey);
+        });
+      });
+
+      if (reportButtonsEls.length) {
+        reportButtonsEls[0].classList.add('active');
+      }
+      renderInventoryMonthlyAnalysisForMonth(sheets, selected, reportOptions[0]?.key || 'oils');
+    }
+
+    function renderInventoryMonthlyAnalysisForMonth(sheets, monthLabel, reportKey = 'oils') {
+      const summaryEl = document.getElementById('monthlyAnalysisSummary');
+      const tablesEl = document.getElementById('monthlyAnalysisTables');
+      if (!tablesEl || !summaryEl) return;
+
+      const allTransactions = (sheets['Transactions'] || []).slice(1).map(row => ({
+        date: (row[0] || '').toString().trim(),
+        brand: (row[1] || '').toString().trim(),
+        serial: (row[2] || '').toString().trim(),
+        partType: (row[3] || '').toString().trim(),
+        qtyChange: toNumber(row[4]),
+        month: (row[6] || '').toString().trim()
+      }));
+      const transactions = allTransactions.filter(tx => tx.month === monthLabel);
+
+      const oilSnapshotRows = (sheets['Oils'] || []).slice(1);
+      const inventorySnapshotRows = (sheets['Inventory'] || []).slice(1);
+      const snapshotRows = (sheets['Snapshots'] || []).slice(1);
+
+      const monthAbbrs = {
+        'january': 'jan', 'jan': 'jan',
+        'february': 'feb', 'feb': 'feb',
+        'march': 'mar', 'mar': 'mar',
+        'april': 'apr', 'apr': 'apr',
+        'may': 'may',
+        'june': 'jun', 'jun': 'jun',
+        'july': 'jul', 'jul': 'jul',
+        'august': 'aug', 'aug': 'aug',
+        'september': 'sep', 'sep': 'sep',
+        'october': 'oct', 'oct': 'oct',
+        'november': 'nov', 'nov': 'nov',
+        'december': 'dec', 'dec': 'dec'
+      };
+
+      function getNormalizedMonthAbbr(label) {
+        if (!label) return '';
+        const clean = label.toString().toLowerCase().trim();
+        return monthAbbrs[clean] || clean.substring(0, 3);
+      }
+
+      // Build snapshot map keyed by brand|type|monthAbbr => originalStock
+      const snapshotMap = new Map();
+      snapshotRows.forEach(r => {
+        const keyRaw = (r[0] || '').toString().replace(/"/g, '').trim();
+        const orig = toNumber(r[1]);
+        if (!keyRaw) return;
+        const parts = keyRaw.split('|').map(p => (p||'').toString().trim());
+        const brand = parts[0] || '';
+        const type = parts[1] || '';
+        const monthKey = parts[2] || '';
+        
+        const mkParts = monthKey.split(/\s+/).map(p => p.trim());
+        const mLabel = mkParts[0] || '';
+        const mAbbr = getNormalizedMonthAbbr(mLabel);
+        
+        const mapKey = `${brand}|${type}|${mAbbr}`.toLowerCase().trim();
+        snapshotMap.set(mapKey, orig);
+      });
+
+      const targetMonthAbbr = getNormalizedMonthAbbr(monthLabel);
+
+      const oilMap = new Map();
+      const inventoryMap = new Map();
+
+      oilSnapshotRows.forEach(row => {
+        const brand = (row[0] || '').toString().trim();
+        const viscosity = (row[1] || '').toString().trim();
+        
+        const mapKey = `${brand}|${viscosity}|${targetMonthAbbr}`.toLowerCase().trim();
+        const openingStock = snapshotMap.has(mapKey) ? Number(snapshotMap.get(mapKey)) : toNumber(row[5]);
+        if (!brand || !viscosity) return;
+        const key = `${brand}|${viscosity}`;
+        if (!oilMap.has(key)) {
+          oilMap.set(key, { brand, viscosity, openingStock, received: 0, issued: 0 });
+        } else {
+          const existing = oilMap.get(key);
+          existing.openingStock += openingStock;
+        }
+      });
+
+      inventorySnapshotRows.forEach(row => {
+        const brand = (row[0] || '').toString().trim();
+        const partNumber = (row[1] || '').toString().trim();
+        
+        const mapKey = `${brand}|${partNumber}|${targetMonthAbbr}`.toLowerCase().trim();
+        const openingStock = snapshotMap.has(mapKey) ? Number(snapshotMap.get(mapKey)) : toNumber(row[3]);
+        if (!brand || !partNumber) return;
+        const key = `${brand}|${partNumber}`;
+        if (!inventoryMap.has(key)) {
+          inventoryMap.set(key, { brand, partNumber, openingStock, received: 0, issued: 0 });
+        } else {
+          const existing = inventoryMap.get(key);
+          existing.openingStock += openingStock;
+        }
+      });
+
+      const oilTransactions = new Map();
+      const inventoryTransactions = new Map();
+
+      transactions.forEach(tx => {
+        const qty = tx.qtyChange;
+        const received = qty > 0 ? qty : 0;
+        const issued = qty < 0 ? Math.abs(qty) : 0;
+        if (isOilTransaction(tx.partType)) {
+          const oilKey = `${tx.brand}|${tx.serial || tx.partType}`;
+          if (tx.brand && (tx.serial || tx.partType)) {
+            if (!oilTransactions.has(oilKey)) {
+              oilTransactions.set(oilKey, { brand: tx.brand, viscosity: tx.serial || tx.partType, received: 0, issued: 0 });
+            }
+            const existing = oilTransactions.get(oilKey);
+            existing.received += received;
+            existing.issued += issued;
+          }
+        } else {
+          const inventoryKey = `${tx.brand}|${tx.serial}`;
+          if (tx.brand && tx.serial) {
+            if (!inventoryTransactions.has(inventoryKey)) {
+              inventoryTransactions.set(inventoryKey, { brand: tx.brand, partNumber: tx.serial, received: 0, issued: 0 });
+            }
+            const existingInv = inventoryTransactions.get(inventoryKey);
+            existingInv.received += received;
+            existingInv.issued += issued;
+          }
+        }
+      });
+
+      const oilKeys = new Set([...oilMap.keys(), ...oilTransactions.keys()]);
+      const inventoryKeys = new Set([...inventoryMap.keys(), ...inventoryTransactions.keys()]);
+
+      const oilRows = Array.from(oilKeys).map(key => {
+        const snapshot = oilMap.get(key) || { openingStock: 0, brand: key.split('|')[0], viscosity: key.split('|')[1] || '' };
+        const tx = oilTransactions.get(key) || { received: 0, issued: 0 };
+        const currentStock = snapshot.openingStock + tx.received - tx.issued;
+        return { brand: snapshot.brand, viscosity: snapshot.viscosity, openingStock: snapshot.openingStock, received: tx.received, issued: tx.issued, currentStock };
+      }).sort((a, b) => a.brand.localeCompare(b.brand) || a.viscosity.localeCompare(b.viscosity));
+
+      const inventoryRows = Array.from(inventoryKeys).map(key => {
+        const snapshot = inventoryMap.get(key) || { openingStock: 0, brand: key.split('|')[0], partNumber: key.split('|')[1] || '' };
+        const tx = inventoryTransactions.get(key) || { received: 0, issued: 0 };
+        const currentStock = snapshot.openingStock + tx.received - tx.issued;
+        return { brand: snapshot.brand, partNumber: snapshot.partNumber, openingStock: snapshot.openingStock, received: tx.received, issued: tx.issued, currentStock };
+      }).sort((a, b) => a.brand.localeCompare(b.brand) || a.partNumber.localeCompare(b.partNumber));
+
+      const totalReceived = transactions.reduce((sum, tx) => sum + Math.max(tx.qtyChange, 0), 0);
+      const totalIssued = transactions.reduce((sum, tx) => sum + Math.max(-tx.qtyChange, 0), 0);
+      const totalOpening = Array.from(oilMap.values()).reduce((sum, item) => sum + item.openingStock, 0) + Array.from(inventoryMap.values()).reduce((sum, item) => sum + item.openingStock, 0);
+      const totalCurrent = totalOpening + totalReceived - totalIssued;
+
+      summaryEl.innerHTML = `
+        <div style="color:#ccc;font-size:13px;">
+          <strong>${escapeHtml(monthLabel || 'All')}</strong> • Tx: ${transactions.length} • +R: ${totalReceived} • -I: ${totalIssued} • Current: ${totalCurrent}
+        </div>
+      `;
+
+      const reportData = {
+        monthLabel,
+        transactions,
+        allTransactions: allTransactions,
+        oilRows,
+        inventoryRows,
+        totals: {
+          totalReceived,
+          totalIssued,
+          totalOpening,
+          totalCurrent
+        }
+      };
+      // remove compact summary display per user request
+      summaryEl.innerHTML = '';
+
+      tablesEl.innerHTML = renderMonthlyReportContent(reportKey, reportData);
+    }
+
+    function getMonthlyReportOptions() {
+      return [
+        { key: 'oils', label: 'Oils Monthly Analysis' },
+        { key: 'inventory', label: 'Inventory Monthly Analysis' },
+        { key: 'salesByViscosity', label: 'Sales by Viscosity' },
+        { key: 'monthlySales', label: 'Monthly Sales — Total Liters' },
+        { key: 'topConsumed', label: 'Top Consumed Oils (Filtered)' }
+      ];
+    }
+
+    function isOilTransaction(partType) {
+      const normalized = (partType || '').toString().trim().toLowerCase();
+      return normalized === 'oil' || normalized.includes('oil');
+    }
+
+    function renderMonthlyReportContent(reportKey, data) {
+      if (!data) return '<p style="color:#999;padding:16px;">No data available.</p>';
+      const { monthLabel, transactions, oilRows, inventoryRows, totals } = data;
+      const oilsOnlyTransactions = transactions.filter(tx => isOilTransaction(tx.partType));
+      const inventoryOnlyTransactions = transactions.filter(tx => !isOilTransaction(tx.partType));
+
+      if (reportKey === 'inventory') {
+        return `
+          <h4 class="section-title" style="font-size:15px;">Inventory Monthly Analysis</h4>
+          ${buildSimpleTableHtml(['Brand','Part Number / Serial','Original Stock','Received','Issued','Current Stock'], inventoryRows.map(row => [row.brand, row.partNumber, row.openingStock, row.received, row.issued, row.currentStock]))}
+        `;
+      }
+
+      if (reportKey === 'salesByViscosity') {
+        const grouped = new Map();
+        oilsOnlyTransactions.forEach(tx => {
+          const viscosity = tx.serial || 'Unknown';
+          const issued = Math.max(-tx.qtyChange, 0);
+          const key = viscosity;
+          if (!grouped.has(key)) grouped.set(key, 0);
+          grouped.set(key, grouped.get(key) + issued);
+        });
+        const rows = Array.from(grouped.entries()).map(([viscosity, issued]) => [viscosity, issued]);
+        return `
+          <h4 class="section-title" style="font-size:15px;">Sales by Viscosity</h4>
+          ${buildSimpleTableHtml(['Viscosity','Issued (Filtered Month)'], rows)}
+        `;
+      }
+
+      if (reportKey === 'monthlySales') {
+        // show all months totals (independent of selected month)
+        const all = data.allTransactions || [];
+        const monthTotals = new Map();
+        all.forEach(tx => {
+          const m = tx.month || 'Unknown';
+          const issued = Math.max(-tx.qtyChange, 0);
+          monthTotals.set(m, (monthTotals.get(m) || 0) + issued);
+        });
+        const rows = Array.from(monthTotals.entries()).sort((a,b) => {
+          const pa = parseMonthLabel(a[0]) || 0;
+          const pb = parseMonthLabel(b[0]) || 0;
+          return pa - pb;
+        }).map(([m, total]) => [m, total]);
+        return `
+          <h4 class="section-title" style="font-size:15px;">Monthly Sales — Total Liters (All Months)</h4>
+          ${buildSimpleTableHtml(['Month','Total Liters Issued'], rows)}
+        `;
+      }
+
+      if (reportKey === 'topConsumed') {
+        // top consumed across all months (use allTransactions if provided)
+        const all = data.allTransactions || [];
+        const grouped = new Map();
+        all.filter(tx => isOilTransaction(tx.partType)).forEach(tx => {
+          const key = `${tx.brand}${tx.serial ? ' / ' + tx.serial : ''}`.trim() || 'Unknown';
+          const issued = Math.max(-tx.qtyChange, 0);
+          if (!grouped.has(key)) grouped.set(key, 0);
+          grouped.set(key, grouped.get(key) + issued);
+        });
+        const rows = Array.from(grouped.entries())
+          .map(([name, issued]) => [name, issued])
+          .sort((a, b) => b[1] - a[1]);
+        return `
+          <h4 class="section-title" style="font-size:15px;">Top Consumed Oils (All Months)</h4>
+          ${buildSimpleTableHtml(['Brand (Oil Model)','Total Issued (All Months)'], rows)}
+        `;
+      }
+
+      return `
+        <h4 class="section-title" style="font-size:15px;">Oils Monthly Analysis</h4>
+        ${buildSimpleTableHtml(['Brand','Viscosity','Original Stock','Received','Issued','Current Stock'], oilRows.map(row => [row.brand, row.viscosity, row.openingStock, row.received, row.issued, row.currentStock]))}
+      `;
+    }
+
+    function getUniqueMonthLabels(rows, monthIndex) {
+      const values = new Set();
+      rows.slice(1).forEach(row => {
+        const month = (row[monthIndex] || '').toString().trim();
+        if (month) values.add(month);
+      });
+      return Array.from(values).sort((a, b) => {
+        const da = parseMonthLabel(a);
+        const db = parseMonthLabel(b);
+        if (da && db) return da - db;
+        if (da) return -1;
+        if (db) return 1;
+        return a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
+      });
+    }
+
+    function parseMonthLabel(label) {
+      if (!label) return null;
+      const normalized = label.toString().trim();
+      const parsed = new Date('1 ' + normalized);
+      if (!isNaN(parsed.getTime())) return parsed.getTime();
+      const parts = normalized.match(/([A-Za-z]+)\s*(\d{4})/);
+      if (parts) {
+        const monthNames = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+        const monthIndex = monthNames.indexOf(parts[1].substr(0,3).toLowerCase());
+        const year = Number(parts[2]);
+        if (monthIndex >= 0 && year) {
+          return new Date(year, monthIndex, 1).getTime();
+        }
+      }
+      return null;
+    }
+
+    function buildSimpleTableHtml(headers, rows) {
+      const headerHtml = headers.map(h => `<th>${escapeHtml(h)}</th>`).join('');
+      const bodyHtml = rows.map(cells => `<tr>${cells.map(cell => `<td>${escapeHtml(String(cell ?? ''))}</td>`).join('')}</tr>`).join('');
+      return `
+        <div class="table-scroll inventory-table-scroll">
+          <table class="data-table inventory-data-table">
+            <thead><tr>${headerHtml}</tr></thead>
+            <tbody>${bodyHtml}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function buildTableHtml(rows, headers, cols, section = '') {
+      if (!Array.isArray(rows) || !rows.length) {
+        return '<p style="color:#999;padding:16px;">No data available.</p>';
+      }
+
+      // header row with filter triggers - compact format with arrow at end
+      const headerHtml = headers.map((h, ci) => {
+        return `<th>
+          <div class="header-with-filter">
+            <span class="header-label">${escapeHtml(h)}</span>
+            <button type="button" class="filter-trigger" data-col-index="${ci}" aria-label="Filter ${escapeHtml(h)}">▾</button>
+            <div class="filter-panel" data-col-index="${ci}" aria-hidden="true"></div>
+          </div>
+        </th>`;
+      }).join('');
+
+      const bodyRows = rows.slice(1).map(row => {
+        const cells = cols.map(colIndex => `<td>${escapeHtml(row[colIndex] || '')}</td>`).join('');
+        return `<tr>${cells}</tr>`;
+      }).join('');
+
+      return `
+        <div class="table-scroll inventory-table-scroll">
+          <table class="data-table inventory-data-table">
+            <thead>
+              <tr>${headerHtml}</tr>
+            </thead>
+            <tbody>${bodyRows}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function attachTableFilters(container) {
+      if (!container) return;
+      const table = container.querySelector('table.inventory-data-table');
+      if (!table) return;
+      const selects = table.querySelectorAll('thead .col-filter');
+      selects.forEach(sel => {
+        sel.addEventListener('change', () => {
+          const values = Array.from(selects).map(s => s.value.trim());
+          const rows = table.querySelectorAll('tbody tr');
+          rows.forEach(r => {
+            const cells = r.querySelectorAll('td');
+            let visible = true;
+            for (let ci = 0; ci < values.length; ci++) {
+              const filterVal = values[ci];
+              if (!filterVal) continue;
+              const cell = cells[ci];
+              const cellText = cell ? cell.innerText.trim() : '';
+              if (cellText !== filterVal) { visible = false; break; }
+            }
+            r.style.display = visible ? '' : 'none';
+          });
+        });
+      });
+    }
+
+    function buildTransactionsHtml(rows) {
+      return buildTableHtml(rows, ['Date','Brand','Serial','Part Type','Qty Change','Type','Month','QR'], [0,1,2,3,4,5,6,7], 'inventory');
+    }
+
     function oilFilter_loadData() {
-      // Load cars data
-      fetch('https://docs.google.com/spreadsheets/d/1-hVGrK0SqiLgXV_zaqhh2bqYCjjr4Q28jzWU8gG6jTU/gviz/tq?tqx=out:csv&sheet=Cars')
+      if (oilFilter_dataLoaded) {
+        return;
+      }
+      oilFilter_dataLoaded = true;
+
+      const carsUrl = 'https://docs.google.com/spreadsheets/d/1ax4pCBDTm6Vkq-MZjmmOY1dgwKCUQS5x1GeffkUYOzI/gviz/tq?tqx=out:csv&sheet=CarsName&timestamp=' + Date.now();
+      const stockUrl = 'https://docs.google.com/spreadsheets/d/1ax4pCBDTm6Vkq-MZjmmOY1dgwKCUQS5x1GeffkUYOzI/gviz/tq?tqx=out:csv&sheet=Stock&timestamp=' + Date.now();
+
+      fetch(carsUrl)
         .then(response => response.text())
         .then(text => {
           oilFilter_carsData = oilFilter_processCarsData(text);
         })
-        .catch(err => console.error('Error loading cars data:', err));
+        .catch(err => {
+          oilFilter_dataLoaded = false;
+          console.error('Error loading cars data:', err);
+        });
 
-      // Load stock data
-      fetch('https://docs.google.com/spreadsheets/d/1ax4pCBDTm6Vkq-MZjmmOY1dgwKCUQS5x1GeffkUYOzI/gviz/tq?tqx=out:csv&sheet=Stock')
+      fetch(stockUrl)
         .then(response => response.text())
         .then(text => {
+          console.log('Stock Sheet Raw CSV:', text.substring(0, 500));
           oilFilter_stockData = oilFilter_processStockData(text);
+          console.log('Processed Stock Data:', oilFilter_stockData);
         })
-        .catch(err => console.error('Error loading stock data:', err));
+        .catch(err => {
+          oilFilter_dataLoaded = false;
+          console.error('Error loading stock data:', err);
+        });
 
-      // Refresh every 30 seconds
-      setInterval(() => {
-        oilFilter_loadData();
-      }, 30000);
+      if (!oilFilter_refreshInterval) {
+        oilFilter_refreshInterval = setInterval(() => {
+          oilFilter_dataLoaded = false;
+          oilFilter_loadData();
+        }, 30000);
+      }
+    }
+
+    function parseCsvLine(line) {
+      const cols = [];
+      let current = '';
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const char = line[i];
+        if (char === '"') {
+          if (inQuotes && line[i + 1] === '"') {
+            current += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (char === ',' && !inQuotes) {
+          cols.push(current);
+          current = '';
+        } else {
+          current += char;
+        }
+      }
+      cols.push(current);
+      return cols;
+    }
+
+    function findHeaderIndex(headers, names, fallback) {
+      const lowerHeaders = headers.map(h => h.trim().toLowerCase());
+      for (const name of names) {
+        const index = lowerHeaders.indexOf(name.toLowerCase());
+        if (index !== -1) {
+          return index;
+        }
+      }
+      return fallback;
+    }
+
+    function toNumber(value) {
+      if (!value && value !== 0) return 0;
+      const normalized = String(value)
+        .trim()
+        .replace(/\u0660/g, '0')
+        .replace(/\u0661/g, '1')
+        .replace(/\u0662/g, '2')
+        .replace(/\u0663/g, '3')
+        .replace(/\u0664/g, '4')
+        .replace(/\u0665/g, '5')
+        .replace(/\u0666/g, '6')
+        .replace(/\u0667/g, '7')
+        .replace(/\u0668/g, '8')
+        .replace(/\u0669/g, '9')
+        .replace(/,/g, '.')
+        .replace(/[^	0-9.\-]/g, '');
+      return parseFloat(normalized) || 0;
     }
 
     function oilFilter_processCarsData(text) {
-      const lines = text.split('\n').slice(1); // Skip header
-      return lines.map(line => {
-        const cols = line.split(',');
+      const lines = text.trim().split(/\r?\n/);
+      if (lines.length <= 1) return [];
+      const headers = parseCsvLine(lines[0]);
+      const modelIndex = findHeaderIndex(headers, ['car model', 'model', 'name', 'carname', 'car name', 'اسم السيارة'], 0);
+      const typeIndex = findHeaderIndex(headers, ['oil type', 'type', 'viscosity', 'الزيت'], 1);
+      const litersIndex = findHeaderIndex(headers, ['liters', 'liter', 'c', 'quantity', 'qty', 'الكمية'], 2);
+      const serviceIndex = findHeaderIndex(headers, ['major service', 'majorservice', 'service', 'major', 'ميجر سيرفس'], 3);
+
+      return lines.slice(1).map(line => {
+        if (!line.trim()) return null;
+        const cols = parseCsvLine(line);
+        const liters = toNumber(cols[litersIndex]);
+        let finalLiters = liters;
+        if (!finalLiters) {
+          for (let i = 2; i < cols.length; i += 1) {
+            const candidate = toNumber(cols[i]);
+            if (candidate > 0) {
+              finalLiters = candidate;
+              break;
+            }
+          }
+        }
         return {
-          carModel: cols[0] ? cols[0].replace(/"/g, '') : '',
-          oilType: cols[1] ? cols[1].replace(/"/g, '') : '',
-          liters: parseFloat(cols[2]) || 0,
-          majorService: parseFloat(cols[3]) || 0
+          carModel: cols[modelIndex] ? cols[modelIndex].replace(/"/g, '').trim() : '',
+          oilType: cols[typeIndex] ? cols[typeIndex].replace(/"/g, '').trim() : '',
+          liters: finalLiters,
+          majorService: toNumber(cols[serviceIndex])
         };
-      }).filter(car => car.carModel);
+      }).filter(car => car && car.carModel);
     }
 
     function oilFilter_processStockData(text) {
-      const lines = text.split('\n').slice(1); // Skip header
-      return lines.map(line => {
-        const cols = line.split(',');
-        const price = parseFloat(cols[2]) || 0;
-        const liters = parseFloat(cols[3]) || 0;
-        const priceLiter = parseFloat(cols[4]) || 0;
-        const effectivePriceLiter = priceLiter > 0 ? priceLiter : (liters > 0 ? price / liters : 0);
+      const lines = text.trim().split(/\r?\n/);
+      if (lines.length <= 1) {
+        console.warn('Stock data has no rows');
+        return [];
+      }
+      const headers = parseCsvLine(lines[0]);
+      console.log('Stock Headers:', headers);
+      
+      // تحديد الأعمدة:
+      // العمود 0 = Key (يحتوي على الماركة|اللزوجة|التاريخ)
+      // العمود 1 = OriginalStock (الكمية المتوفرة)
+      const keyIndex = 0;
+      const stockIndex = 1;
+
+      const result = lines.slice(1).map((line, lineIdx) => {
+        if (!line.trim()) return null;
+        const cols = parseCsvLine(line);
+        
+        const keyValue = cols[keyIndex] ? cols[keyIndex].replace(/"/g, '').trim() : '';
+        if (!keyValue) return null;
+        
+        // استخراج الماركة واللزوجة من Key
+        // مثال: "BIZOL|0W20|May 2025" -> brand="BIZOL", type="0W20"
+        const parts = keyValue.split('|');
+        const brand = parts[0] ? parts[0].trim() : '';
+        const type = parts[1] ? parts[1].trim() : '';
+        const contAvailable = toNumber(cols[stockIndex]);
+        
+        if (!brand || contAvailable <= 0) return null; // تخطي إذا لا توجد ماركة أو كمية
+        
+        console.log(`Stock Row ${lineIdx}:`, {keyValue, brand, type, contAvailable});
+        
         return {
-          brand: cols[0] ? cols[0].replace(/"/g, '') : '',
-          type: cols[1] ? cols[1].replace(/"/g, '') : '',
-          price: price,
-          liters: liters,
-          priceLiter: priceLiter,
-          effectivePriceLiter: effectivePriceLiter,
-          country: cols[5] ? cols[5].replace(/"/g, '') : '',
-          contAvailable: parseInt(cols[6]) || 0
+          brand: brand,
+          type: type,
+          price: 0,
+          liters: contAvailable,
+          priceLiter: 0,
+          effectivePriceLiter: 0,
+          country: '',
+          contAvailable: contAvailable
         };
-      }).filter(oil => oil.brand);
+      }).filter(oil => oil);
+      
+      console.log('Final Stock Data:', result);
+      return result;
     }
 
     function oilFilter_translateBrand(brand) {
@@ -12482,7 +13995,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         'WAGNER': 'واجنر الماني 🇩🇪',
         'DUCKHAMS': 'داكهام بريطاني 🇬🇧',
         'BIZOL': 'بيزول الماني 🇩🇪',
-        'VICTOR': 'فيكتور ألماني 🇩🇪',
+        'VICTOR': 'فيكتور الماني 🇩🇪',
         'LIQUI MOLY': 'ليكي مولي الماني 🇩🇪',
         'MOTORCRAFT': 'موتركرافت امريكي 🇺🇸',
         'G-ENERGY': 'جي-إنرجي إيطالي 🇮🇹',
@@ -12511,6 +14024,13 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
           <input type="text" id="oilFilterCarSearch" placeholder="ابحث عن السيارة..." class="form-control" style="margin-bottom:12px;">
           <div class="table-scroll" style="max-height:400px;">
             <table class="data-table" id="oilFilterCarTable">
+              <thead>
+                <tr>
+                  <th>نموذج السيارة</th>
+                  <th>نوع الزيت (اللزوجة)</th>
+                  <th>التصفية العامة</th>
+                </tr>
+              </thead>
               <tbody></tbody>
             </table>
           </div>
@@ -12535,7 +14055,8 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         tr.onclick = () => oilFilter_selectCar(car);
         tr.innerHTML = `
           <td>${escapeHtml(car.carModel)}</td>
-          <td>${car.majorService > 0 ? '<button class="btn-info" onclick="oilFilter_showMajorService(event, ' + car.majorService + ')">ℹ️</button>' : ''}</td>
+          <td>${escapeHtml(car.oilType || '')}</td>
+          <td>${car.majorService > 0 ? car.majorService + ' د.ك' : ''}</td>
         `;
         tbody.appendChild(tr);
       });
@@ -12555,7 +14076,7 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
             <h3 class="section-title">اختيار نوع الفلتر</h3>
             <button class="btn-back" onclick="oilFilter_showCarList()">رجوع</button>
           </div>
-          <div class="service-options">
+          <div class="oil-service-options">
             <button class="btn-option" data-filter="german">ألمانية (12 د.ك)</button>
             <button class="btn-option" data-filter="other">أمريكية/يابانية/كورية (8 د.ك)</button>
             <button class="btn-option" data-filter="custom">أخرى (أدخل السعر)</button>
@@ -12592,42 +14113,64 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       oilFilter_currentStep = 'results';
       const contentArea = document.getElementById('contentArea');
       const car = oilFilter_selectedCar;
-      const availableOils = oilFilter_stockData.filter(oil => oil.contAvailable >= car.liters);
+      if (!car || !car.liters) {
+        contentArea.innerHTML = `
+          <div class="form-section full-width" style="text-align:center; padding:24px; color:#ddd;">
+            <p>لا يمكن حساب الكمية لأن بيانات السيارة أو عمود اللترات غير موجود.</p>
+            <p>تأكد من أن جدول CarsName يحتوي على قيمة صحيحة في العمود C.</p>
+          </div>
+        `;
+        return;
+      }
 
+      // Only keep oils that match the car's viscosities and have sufficient quantity
+      const wantedVis = (parseViscosities(car.oilType || '') || []).map(v => v.toString().toUpperCase());
+      const availableOils = oilFilter_stockData.filter(oil => {
+        const vis = (oil.type || '').toString().toUpperCase();
+        return wantedVis.includes(vis) && oil.contAvailable >= car.liters && oil.contAvailable > 0;
+      });
       availableOils.sort((a, b) => (a.effectivePriceLiter * car.liters) - (b.effectivePriceLiter * car.liters));
+
+      const resultsHtml = availableOils.length > 0 ? availableOils.map((oil, index) => {
+        const oilTotal = oil.effectivePriceLiter * car.liters;
+        const grandTotal = oilTotal + oilFilter_filterPrice + oilFilter_servicePrice;
+        const message = `متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${car.liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${grandTotal.toFixed(3)} دك`;
+        return `
+          <div class="oil-card">
+            <div class="oil-card-header">
+              <h4>${escapeHtml(oilFilter_translateBrand(oil.brand))}</h4>
+              <span class="oil-price">${grandTotal.toFixed(2)} د.ك</span>
+            </div>
+            <div class="oil-card-details">
+              <p>اللزوجة: ${escapeHtml(oil.type)}</p>
+              <p>سعر اللتر الواحد: ${oil.effectivePriceLiter.toFixed(2)} د.ك</p>
+              <p>الكمية: ${car.liters} لتر</p>
+              <p>المتوفر: ${oil.contAvailable} لتر</p>
+              <p>تفاصيل: زيت ${oilTotal.toFixed(2)} + فلتر ${oilFilter_filterPrice} + خدمة ${oilFilter_servicePrice}</p>
+              <p>التصفية العامة: ${car.majorService > 0 ? car.majorService : 'غير متوفر'} د.ك <span class="major-service-info" onclick="oilFilter_showMajorService(event, ${car.majorService || 0})">ℹ️</span></p>
+            </div>
+            <button class="btn-primary oil-copy-btn" type="button" data-copy-message="${escapeAttribute(message)}">نسخ العرض</button>
+          </div>
+        `;
+      }).join('') : `
+          <div class="form-section full-width" style="text-align:center; padding:24px; color:#ddd;">
+            <p>لا توجد زيوت متاحة حالياً للكمية المطلوبة.</p>
+            <p>تأكد من تحميل البيانات أو اختر سيارة/كمية أخرى.</p>
+          </div>
+        `;
 
       contentArea.innerHTML = `
         <div class="form-section full-width">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
-            <h3 class="section-title">الزيوت المتاحة لـ ${escapeHtml(car.carModel)}</h3>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px; flex-wrap:wrap;">
+            <h3 class="section-title">الزيوت المتاحة لـ ${escapeHtml(car ? car.carModel : '')}</h3>
             <button class="btn-back" onclick="oilFilter_showFilterSelection()">رجوع</button>
           </div>
           <div class="oil-results-grid">
-            ${availableOils.map(oil => {
-              const oilTotal = oil.effectivePriceLiter * car.liters;
-              const grandTotal = oilTotal + oilFilter_filterPrice + oilFilter_servicePrice;
-              const message = `متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${car.liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${grandTotal.toFixed(2)} دك
-
-مناسب لسيارة: ${oilFilter_getArabicCarName(car.carModel)}`;
-              return `
-                <div class="oil-card">
-                  <div class="oil-card-header">
-                    <h4>${escapeHtml(oilFilter_translateBrand(oil.brand))}</h4>
-                    <span class="oil-price">${grandTotal.toFixed(2)} د.ك</span>
-                  </div>
-                  <div class="oil-card-details">
-                    <p>اللزوجة: ${escapeHtml(oil.type)}</p>
-                    <p>الكمية: ${car.liters} لتر</p>
-                    <p>المتوفر: ${oil.contAvailable} عبوة</p>
-                    <p>تفاصيل: زيت ${oilTotal.toFixed(2)} + فلتر ${oilFilter_filterPrice} + خدمة ${oilFilter_servicePrice}</p>
-                  </div>
-                  <button class="btn-primary oil-copy-btn" onclick="oilFilter_copyMessage('${message.replace(/'/g, "\\'")}')">نسخ العرض</button>
-                </div>
-              `;
-            }).join('')}
+            ${resultsHtml}
           </div>
         </div>
       `;
+      oilFilter_attachCopyButtons();
     }
 
     function oilFilter_selectOil(oil) {
@@ -12642,28 +14185,59 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
         <div class="form-section full-width">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <h3 class="section-title">الحاسبة اليدوية - خطوة 1: عدد اللترات</h3>
-            <button class="btn-back" onclick="renderOilFilterInterface()">رجوع</button>
+            <button class="btn-back" onclick="renderOilFilterInterface()">رجوع إلى القائمة</button>
           </div>
           <input type="number" id="manualLiters" placeholder="أدخل عدد اللترات" class="form-control">
           <button class="btn-primary" onclick="oilFilter_manualStep2()">التالي</button>
         </div>
       `;
+      const manualInput = document.getElementById('manualLiters');
+      if (manualInput) {
+        manualInput.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            oilFilter_manualStep2();
+          }
+        });
+      }
     }
 
     function oilFilter_manualStep2() {
       oilFilter_liters = parseFloat(document.getElementById('manualLiters').value) || 0;
       oilFilter_currentStep = 'manualstep2';
       const contentArea = document.getElementById('contentArea');
-      const viscosities = [...new Set(oilFilter_stockData.filter(oil => oil.contAvailable >= oilFilter_liters).map(oil => oil.type))];
+      const availableOils = oilFilter_stockData.filter(oil => oil.contAvailable >= oilFilter_liters && oil.contAvailable > 0);
+      const viscosities = [...new Set(availableOils.map(oil => oil.type))].filter(Boolean);
+
+      if (!oilFilter_liters) {
+        contentArea.innerHTML = `
+          <div class="form-section full-width" style="text-align:center; padding:24px; color:#ddd;">
+            <p>أدخل عدد اللترات أولاً ثم اضغط التالي.</p>
+            <button class="btn-primary" onclick="oilFilter_showManualCalculator()">العودة</button>
+          </div>
+        `;
+        return;
+      }
+
+      if (!viscosities.length) {
+        contentArea.innerHTML = `
+          <div class="form-section full-width" style="text-align:center; padding:24px; color:#ddd;">
+            <p>لا توجد زيوت متاحة للكمية ${oilFilter_liters} لتر.</p>
+            <p>تحقق من كمية المخزون في جدول Stock أو جرب كمية أقل.</p>
+            <button class="btn-primary" onclick="oilFilter_showManualCalculator()">العودة</button>
+          </div>
+        `;
+        return;
+      }
 
       contentArea.innerHTML = `
         <div class="form-section full-width">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <h3 class="section-title">الحاسبة اليدوية - خطوة 2: اللزوجة</h3>
-            <button class="btn-back" onclick="oilFilter_showManualCalculator()">رجوع</button>
+            <button class="btn-back" onclick="oilFilter_showManualCalculator()">رجوع إلى القائمة</button>
           </div>
-          <div class="service-options">
-            ${viscosities.map(v => `<button class="btn-option" data-viscosity="${v}">${v}</button>`).join('')}
+          <div class="oil-service-options">
+            ${viscosities.map(v => `<button class="btn-option" data-viscosity="${escapeHtml(v)}">${escapeHtml(v)}</button>`).join('')}
           </div>
         </div>
       `;
@@ -12679,38 +14253,13 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
     function oilFilter_manualStep3() {
       oilFilter_currentStep = 'manualstep3';
       const contentArea = document.getElementById('contentArea');
-      const oils = oilFilter_stockData.filter(oil => oil.type === oilFilter_selectedViscosity && oil.contAvailable >= oilFilter_liters);
-
       contentArea.innerHTML = `
         <div class="form-section full-width">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
-            <h3 class="section-title">الحاسبة اليدوية - خطوة 3: الماركة</h3>
-            <button class="btn-back" onclick="oilFilter_manualStep2()">رجوع</button>
+            <h3 class="section-title">الحاسبة اليدوية - خطوة 3: نوع الفلتر</h3>
+            <button class="btn-back" onclick="oilFilter_showManualCalculator()">رجوع إلى القائمة</button>
           </div>
-          <div class="service-options">
-            ${oils.map(oil => `<button class="btn-option" data-oil="${JSON.stringify(oil).replace(/"/g, '&quot;')}">${oilFilter_translateBrand(oil.brand)}</button>`).join('')}
-          </div>
-        </div>
-      `;
-
-      document.querySelectorAll('[data-oil]').forEach(btn => {
-        btn.onclick = () => {
-          oilFilter_selectedOil = JSON.parse(btn.dataset.oil);
-          oilFilter_manualStep4();
-        };
-      });
-    }
-
-    function oilFilter_manualStep4() {
-      oilFilter_currentStep = 'manualstep4';
-      const contentArea = document.getElementById('contentArea');
-      contentArea.innerHTML = `
-        <div class="form-section full-width">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
-            <h3 class="section-title">الحاسبة اليدوية - خطوة 4: نوع الفلتر</h3>
-            <button class="btn-back" onclick="oilFilter_manualStep3()">رجوع</button>
-          </div>
-          <div class="service-options">
+          <div class="oil-service-options">
             <button class="btn-option" data-filter="german">ألمانية (12 د.ك)</button>
             <button class="btn-option" data-filter="other">أمريكية/يابانية/كورية (8 د.ك)</button>
             <button class="btn-option" data-filter="custom">أخرى (أدخل السعر)</button>
@@ -12721,15 +14270,24 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
           </div>
         </div>
       `;
+      const customFilterInputManual = document.getElementById('customFilterInputManual');
+      if (customFilterInputManual) {
+        customFilterInputManual.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            oilFilter_setCustomFilterManual();
+          }
+        });
+      }
 
       document.querySelectorAll('[data-filter]').forEach(btn => {
         btn.onclick = () => {
           if (btn.dataset.filter === 'german') {
             oilFilter_filterPrice = 12;
-            oilFilter_showInvoice();
+            oilFilter_manualShowResults();
           } else if (btn.dataset.filter === 'other') {
             oilFilter_filterPrice = 8;
-            oilFilter_showInvoice();
+            oilFilter_manualShowResults();
           } else if (btn.dataset.filter === 'custom') {
             document.getElementById('customFilterPriceManual').classList.remove('hidden');
           }
@@ -12737,10 +14295,66 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       });
     }
 
+    function oilFilter_manualShowResults() {
+      oilFilter_currentStep = 'manualresults';
+      const contentArea = document.getElementById('contentArea');
+      const oils = oilFilter_stockData
+        .filter(oil => oil.type === oilFilter_selectedViscosity && oil.contAvailable >= oilFilter_liters)
+        .sort((a, b) => (a.effectivePriceLiter * oilFilter_liters) - (b.effectivePriceLiter * oilFilter_liters));
+
+      if (!oils.length) {
+        contentArea.innerHTML = `
+          <div class="form-section full-width" style="text-align:center; padding:24px; color:#ddd;">
+            <p>لا توجد زيوت متاحة لللزوجة ${escapeHtml(oilFilter_selectedViscosity)} والكمية ${oilFilter_liters} لتر.</p>
+            <button class="btn-primary" onclick="oilFilter_manualStep2()">العودة</button>
+          </div>
+        `;
+        return;
+      }
+
+      const resultsHtml = oils.map((oil, index) => {
+        const oilTotal = oil.effectivePriceLiter * oilFilter_liters;
+        const grandTotal = oilTotal + oilFilter_filterPrice + oilFilter_servicePrice;
+        const message = `متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${oilFilter_liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${grandTotal.toFixed(3)} دك`;
+        return `
+          <div class="oil-card">
+            <div class="oil-card-header">
+              <h4>${escapeHtml(oilFilter_translateBrand(oil.brand))}</h4>
+              <span class="oil-price">${grandTotal.toFixed(2)} د.ك</span>
+            </div>
+            <div class="oil-card-details">
+              <p><strong>اللزوجة:</strong> ${escapeHtml(oil.type)}</p>
+              <p><strong>سعر اللتر الواحد:</strong> ${oil.effectivePriceLiter.toFixed(2)} د.ك</p>
+              <p><strong>كمية السيارة:</strong> ${oilFilter_liters} لتر</p>
+              <p><strong>المتوفر:</strong> ${oil.contAvailable} لتر</p>
+            </div>
+            <button class="btn-primary oil-copy-btn" type="button" data-copy-message="${escapeAttribute(message)}">نسخ العرض</button>
+          </div>
+        `;
+      }).join('');
+
+      contentArea.innerHTML = `
+        <div class="form-section full-width">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px; flex-wrap:wrap;">
+            <div>
+              <h3 class="section-title">الزيوت المتاحة</h3>
+              <p style="color:#ccc; margin: 4px 0 0;">اللزوجة: ${escapeHtml(oilFilter_selectedViscosity)} — الفلتر: ${oilFilter_filterPrice} د.ك</p>
+            </div>
+            <button class="btn-back" onclick="renderOilFilterInterface()">رجوع إلى القائمة</button>
+          </div>
+          <div class="oil-results-grid">
+            ${resultsHtml}
+          </div>
+        </div>
+      `;
+
+      oilFilter_attachCopyButtons();
+    }
+
     function oilFilter_setCustomFilterManual() {
       const price = parseFloat(document.getElementById('customFilterInputManual').value) || 0;
       oilFilter_filterPrice = price;
-      oilFilter_showInvoice();
+      oilFilter_manualShowResults();
     }
 
     function oilFilter_showInvoice() {
@@ -12753,15 +14367,14 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       const oilTotal = effectivePriceLiter * liters;
       const total = oilTotal + oilFilter_filterPrice + oilFilter_servicePrice;
 
-      const message = `متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${total.toFixed(2)} دك
-
-مناسب لسيارة: ${car ? oilFilter_getArabicCarName(car.carModel) : 'غير محدد'}`;
+      const message = `متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${total.toFixed(3)} دك`;
+      const backAction = car ? 'oilFilter_showResults()' : 'oilFilter_manualShowResults()';
 
       contentArea.innerHTML = `
         <div class="form-section full-width">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <h3 class="section-title">الفاتورة النهائية</h3>
-            <button class="btn-back" onclick="${oilFilter_currentStep === 'results' ? 'oilFilter_showResults()' : 'oilFilter_manualStep4()'}">رجوع</button>
+            <button class="btn-back" onclick="${backAction}">رجوع</button>
           </div>
           <div class="invoice-details">
             <p><strong>الزيت:</strong> ${escapeHtml(oilFilter_translateBrand(oil.brand))} - ${escapeHtml(oil.type)}</p>
@@ -12771,38 +14384,68 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
             <p><strong>الخدمة الميكانيكية:</strong> ${oilFilter_servicePrice} د.ك</p>
             <p><strong>الإجمالي:</strong> ${total.toFixed(2)} د.ك</p>
           </div>
-          <button class="btn-primary" onclick="oilFilter_copyMessage('${message.replace(/'/g, "\\'")}')">نسخ الرسالة</button>
+          <button class="btn-primary" type="button" data-copy-message="${escapeAttribute(message)}">نسخ الرسالة</button>
         </div>
       `;
+
+      oilFilter_attachCopyButtons();
     }
 
     function oilFilter_showMajorService(event, price) {
       event.stopPropagation();
+      const message = `التصفية العامة في بورتراج
+
+التصفية العامة تشمل:
+
+* تبديل بلاكات
+* تبديل فلتر هواء
+* تبديل فلتر مكيف
+* منظف دورة البانزين
+* بخاخ التصفية
+* تبديل زيت المكينة
+* تبديل فلتر الزيت
+* برمجة علامة الخدمة (عن طريق جهاز الكومبيوتر)
+* فحص لمستوى الزيوت والسوائل (ماء راديتر - زيت السكان - زيت القير)
+* فحص لحالة المساحات والتواير
+* فحص السفايف والديسكات
+
+جميع القطع أصلية معتمدة من الوكلاء الرسمية
+
+رسوم الخدمة مع جميع القطع المذكورة: ${price} د.ك`;
       const modal = document.createElement('div');
       modal.className = 'modal-overlay';
       modal.innerHTML = `
-        <div class="modal-content">
-          <h4>التصفية العامة</h4>
-          <ul>
-            <li>تبديل بلاكات</li>
-            <li>تبديل فلتر هواء</li>
-            <li>تبديل فلتر مكيف</li>
-            <li>منظف دورة البانزين</li>
-            <li>بخاخ التصفية</li>
-            <li>تبديل زيت المكينة</li>
-            <li>تبديل فلتر الزيت</li>
-            <li>برمجة علامة الخدمة</li>
-            <li>فحص مستوى الزيوت والسوائل</li>
-            <li>فحص المساحات والتواير</li>
-            <li>فحص السفايف والديسكات</li>
-          </ul>
-          <p><strong>ملاحظة:</strong> جميع القطع أصلية معتمدة من الوكلاء الرسمية</p>
-          <p><strong>السعر:</strong> ${price} د.ك</p>
-          <button class="btn-primary" onclick="oilFilter_copyMajorServiceMessage(${price})">نسخ رسالة التصفية العامة</button>
-          <button class="btn-back" onclick="this.closest('.modal-overlay').remove()">إغلاق</button>
+        <div class="modal">
+          <button type="button" class="modal-close" aria-label="إغلاق">×</button>
+          <h3>التصفية العامة</h3>
+          <div class="modal-message" style="background:#111; border:1px solid #444; color:#eee; padding:14px; border-radius:10px; margin-top:10px;">
+            <ul style="padding-right:14px; margin:0 0 12px; list-style: none;">
+              <li>• تبديل بلاكات</li>
+              <li>• تبديل فلتر هواء</li>
+              <li>• تبديل فلتر مكيف</li>
+              <li>• منظف دورة البانزين</li>
+              <li>• بخاخ التصفية</li>
+              <li>• تبديل زيت المكينة</li>
+              <li>• تبديل فلتر الزيت</li>
+              <li>• برمجة علامة الخدمة</li>
+              <li>• فحص مستوى الزيوت والسوائل</li>
+              <li>• فحص المساحات والتواير</li>
+              <li>• فحص السفايف والديسكات</li>
+            </ul>
+            <p style="margin:0; font-weight:700; color:#F2BC1B;">السعر: ${price} د.ك</p>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" data-copy-message="${escapeAttribute(message)}">نسخ رسالة التصفية العامة</button>
+            <button type="button" class="btn-secondary" data-close-modal>إغلاق</button>
+          </div>
         </div>
       `;
       document.body.appendChild(modal);
+      modal.querySelector('.modal-close').onclick = () => modal.remove();
+      const closeBtn = modal.querySelector('[data-close-modal]');
+      if (closeBtn) closeBtn.onclick = () => modal.remove();
+      modal.addEventListener('click', e => { if (e.target === modal) modal.remove(); });
+      oilFilter_attachCopyButtons();
     }
 
     function oilFilter_copyMajorServiceMessage(price) {
@@ -12810,45 +14453,504 @@ ${wash.services.map(s => `• ${s}`).join('\n')}
       oilFilter_copyMessage(message);
     }
 
-    function oilFilter_copyMessage(message) {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(message).then(() => {
-          oilFilter_showCopySuccess();
-        }).catch(() => {
-          oilFilter_fallbackCopyTextToClipboard(message);
+    function oilFilter_copyMessage(message, btn) {
+      if (!message) return;
+      const handleResult = (success) => oilFilter_showCopyStatus(btn, success);
+
+      const copyWithClipboard = () => {
+        return navigator.clipboard.writeText(message).then(() => true);
+      };
+
+      const copyWithFallback = () => {
+        return new Promise((resolve, reject) => {
+          const ta = document.createElement('textarea');
+          ta.value = message;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'absolute';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          try {
+            const successful = document.execCommand('copy');
+            document.body.removeChild(ta);
+            if (successful) {
+              resolve(true);
+            } else {
+              reject(new Error('execCommand failed'));
+            }
+          } catch (e) {
+            document.body.removeChild(ta);
+            reject(e);
+          }
         });
-      } else {
-        oilFilter_fallbackCopyTextToClipboard(message);
-      }
+      };
+
+      const copyPromise = (navigator.clipboard && navigator.clipboard.writeText)
+        ? copyWithClipboard().catch(() => copyWithFallback())
+        : copyWithFallback();
+
+      copyPromise.then(() => handleResult(true)).catch(() => handleResult(false));
     }
 
-    function oilFilter_showCopySuccess() {
-      const btns = document.querySelectorAll('.oil-copy-btn');
-      btns.forEach(btn => {
-        btn.classList.add('success');
-        btn.textContent = 'تم النسخ!';
-        setTimeout(() => {
-          btn.classList.remove('success');
-          btn.textContent = 'نسخ العرض';
-        }, 2000);
+    function oilFilter_attachCopyButtons() {
+      document.querySelectorAll('[data-copy-message]').forEach(btn => {
+        if (btn.dataset.copyAttached) return;
+        btn.dataset.copyAttached = 'true';
+        btn.onclick = () => oilFilter_copyMessage(btn.dataset.copyMessage || '', btn);
       });
     }
 
-    function oilFilter_fallbackCopyTextToClipboard(text) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try {
-        document.execCommand('copy');
-        oilFilter_showCopySuccess();
-      } catch (e) {
-        console.warn('Fallback copy failed', e);
-        alert('فشل في النسخ');
+    function escapeAttribute(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\r/g, '')
+        .replace(/\n/g, '&#10;');
+    }
+
+    function oilFilter_copyAllOilsManual() {
+      const oils = oilFilter_stockData
+        .filter(oil => oil.type === oilFilter_selectedViscosity && oil.contAvailable >= oilFilter_liters)
+        .sort((a, b) => (a.effectivePriceLiter * oilFilter_liters) - (b.effectivePriceLiter * oilFilter_liters));
+
+      const allMessages = oils.map((oil, index) => {
+        const oilTotal = oil.effectivePriceLiter * oilFilter_liters;
+        const grandTotal = oilTotal + oilFilter_filterPrice + oilFilter_servicePrice;
+        return `${index + 1}- متوفر زيت ${oilFilter_translateBrand(oil.brand)} (${oilFilter_liters}) لتر ودرجة اللزوجة ${oil.type} مع الفلتر من الوكيل المعتمد مع فحص مجاني لمستوى غاز المكيف وإعادة برمجة علامة الخدمة جدام البيت بقيمة ${grandTotal.toFixed(3)} دك`;
+      }).join('\n\n');
+
+      oilFilter_copyMessage(allMessages);
+    }
+
+    function oilFilter_showCopyStatus(btn, success) {
+      if (!btn) return;
+      const originalText = btn.textContent;
+      const originalClass = btn.className;
+      btn.classList.remove('success', 'failure');
+      if (success) {
+        btn.classList.add('success');
+        btn.textContent = 'تم النسخ!';
+      } else {
+        btn.classList.add('failure');
+        btn.textContent = 'فشل في النسخ';
       }
-      document.body.removeChild(ta);
+      setTimeout(() => {
+        btn.className = originalClass;
+        btn.textContent = originalText;
+      }, 2000);
+    }
+
+    // Advanced filters: convert simple selects into multi-select searchable panels and add date range picker
+    function attachAdvancedTableFilters(container) {
+      if (!container) return;
+      const table = container.querySelector('table.inventory-data-table');
+      if (!table) return;
+      const clearBtn = container.querySelector('.btn-clear-filters');
+      const headers = Array.from(table.querySelectorAll('thead th'));
+      const rows = Array.from(table.querySelectorAll('tbody tr'));
+      const allRowsData = rows.map(row => Array.from(row.querySelectorAll('td')).map(td => td.innerText.trim()));
+      const columnFilters = {};
+
+      headers.forEach((th, ci) => {
+        const colNameEl = th.querySelector('.header-label')?.innerText.trim() || '';
+        const colName = colNameEl.replace(/\s*▾\s*$/, '').trim(); // remove arrow from display
+        const headerLabel = th.querySelector('.header-label');
+        const panel = th.querySelector('.filter-panel');
+        if (!panel) return;
+
+        panel.innerHTML = '';
+        const panelContent = document.createElement('div');
+        panelContent.className = 'filter-dropdown-content';
+        panel.appendChild(panelContent);
+
+        // attach click handler to header label to show/hide panel
+        if (headerLabel) {
+          headerLabel.style.cursor = 'pointer';
+          headerLabel.onclick = (e) => {
+            e.stopPropagation();
+            const isVisible = panel.style.display === 'block';
+            document.querySelectorAll('.filter-panel').forEach(other => {
+              if (other !== panel) other.style.display = 'none';
+            });
+            if (!isVisible) {
+              const rect = headerLabel.getBoundingClientRect();
+              panel.style.top = (rect.bottom + 8) + 'px';
+              panel.style.left = Math.max(10, rect.right - 220) + 'px';
+            }
+            panel.style.display = isVisible ? 'none' : 'block';
+          };
+        }
+
+        const trigger = th.querySelector('.filter-trigger');
+        if (trigger) {
+          trigger.onclick = (e) => {
+            e.stopPropagation();
+            const isVisible = panel.style.display === 'block';
+            document.querySelectorAll('.filter-panel').forEach(other => {
+              if (other !== panel) other.style.display = 'none';
+            });
+            if (!isVisible && headerLabel) {
+              const rect = headerLabel.getBoundingClientRect();
+              panel.style.top = (rect.bottom + 8) + 'px';
+              panel.style.left = Math.max(10, rect.right - 220) + 'px';
+            }
+            panel.style.display = isVisible ? 'none' : 'block';
+          };
+        }
+
+        if (colName === 'Date') {
+          panelContent.innerHTML = `
+            <div class="date-range-row">
+              <label>From<input type="date" class="filter-date-from datetime-control"></label>
+              <label>To<input type="date" class="filter-date-to datetime-control"></label>
+            </div>
+          `;
+          const fromInput = panelContent.querySelector('.filter-date-from');
+          const toInput = panelContent.querySelector('.filter-date-to');
+          const updateDateFilter = () => {
+            const from = fromInput.value || '';
+            const to = toInput.value || '';
+            if (from || to) {
+              columnFilters[ci] = { type: 'date', from, to };
+            } else {
+              delete columnFilters[ci];
+            }
+            applyFilters();
+          };
+          fromInput.addEventListener('change', updateDateFilter);
+          toInput.addEventListener('change', updateDateFilter);
+        } else {
+          const valuesSet = new Set();
+          allRowsData.forEach(cells => {
+            const value = (cells[ci] || '').toString().trim();
+            if (value !== '') valuesSet.add(value);
+          });
+          const values = Array.from(valuesSet).sort((a, b) => a.localeCompare(b, undefined, {numeric:true}));
+
+          panelContent.innerHTML = `
+            <input type="text" class="filter-search form-control" placeholder="Search..." />
+            <div class="filter-options-list"></div>
+          `;
+          const searchInput = panelContent.querySelector('.filter-search');
+          const optionsList = panelContent.querySelector('.filter-options-list');
+
+          const noneLabel = document.createElement('label');
+          noneLabel.className = 'filter-option-item filter-option-none';
+          const noneCheckbox = document.createElement('input');
+          noneCheckbox.type = 'checkbox';
+          noneCheckbox.dataset.colIndex = ci;
+          noneCheckbox.dataset.value = '__NONE__';
+          noneCheckbox.style.accentColor = '#F2BC1B';
+          noneCheckbox.addEventListener('change', () => {
+            if (noneCheckbox.checked) {
+              optionsList.querySelectorAll('input[type=checkbox]').forEach(cb => {
+                if (cb !== noneCheckbox) cb.checked = false;
+              });
+              delete columnFilters[ci];
+              applyFilters();
+              rebuildFilterOptions(ci);
+            } else {
+              const checkedValues = Array.from(optionsList.querySelectorAll('input[type=checkbox]:checked')).filter(cb => cb !== noneCheckbox).map(cb => cb.dataset.value);
+              if (!checkedValues.length) {
+                delete columnFilters[ci];
+                applyFilters();
+                rebuildFilterOptions(ci);
+              }
+            }
+          });
+          noneLabel.appendChild(noneCheckbox);
+          const noneText = document.createElement('span');
+          noneText.textContent = 'None';
+          noneLabel.appendChild(noneText);
+          optionsList.appendChild(noneLabel);
+
+          values.forEach(value => {
+            const optionLabel = document.createElement('label');
+            optionLabel.className = 'filter-option-item';
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.dataset.colIndex = ci;
+            checkbox.dataset.value = value;
+            checkbox.style.accentColor = '#F2BC1B';
+            checkbox.addEventListener('change', () => {
+              if (checkbox.checked) {
+                noneCheckbox.checked = false;
+              }
+              const checkedValues = Array.from(optionsList.querySelectorAll('input[type=checkbox]:checked')).filter(cb => cb !== noneCheckbox).map(cb => cb.dataset.value);
+              if (checkedValues.length) {
+                columnFilters[ci] = { type: 'multi', values: checkedValues };
+              } else {
+                delete columnFilters[ci];
+              }
+              applyFilters();
+              rebuildFilterOptions(ci); // Update other filter options based on this selection
+            });
+            optionLabel.appendChild(checkbox);
+            const span = document.createElement('span');
+            span.textContent = value;
+            optionLabel.appendChild(span);
+            optionsList.appendChild(optionLabel);
+          });
+
+          searchInput.addEventListener('input', () => {
+            const query = searchInput.value.trim().toLowerCase();
+            optionsList.querySelectorAll('.filter-option-item').forEach(label => {
+              const text = label.innerText.trim().toLowerCase();
+              if (label.classList.contains('filter-option-none')) {
+                label.style.display = 'flex';
+              } else {
+                label.style.display = text.includes(query) ? 'flex' : 'none';
+              }
+            });
+          });
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.filter-panel') && !e.target.closest('.header-label') && !e.target.closest('.filter-trigger')) {
+          document.querySelectorAll('.filter-panel').forEach(panel => panel.style.display = 'none');
+        }
+      });
+
+      // Reposition panels on scroll and resize to keep them aligned with headers
+      function repositionOpenPanels() {
+        headers.forEach((th, ci) => {
+          const headerLabel = th.querySelector('.header-label');
+          const panel = th.querySelector('.filter-panel');
+          if (panel && panel.style.display === 'block' && headerLabel) {
+            const rect = headerLabel.getBoundingClientRect();
+            panel.style.top = (rect.bottom + 8) + 'px';
+            panel.style.left = Math.max(10, rect.right - 220) + 'px';
+          }
+        });
+      }
+
+      window.addEventListener('resize', repositionOpenPanels);
+      table.closest('.table-scroll')?.addEventListener('scroll', repositionOpenPanels);
+      document.addEventListener('scroll', repositionOpenPanels);
+
+      // Rebuild filter options based on currently filtered data (dependent filtering)
+      function rebuildFilterOptions(excludeColIndex = null) {
+        headers.forEach((th, ci) => {
+          if (excludeColIndex === ci) return; // skip the filter being modified
+          const colNameEl = th.querySelector('.header-label')?.innerText.trim() || '';
+          const colName = colNameEl.replace(/\s*▾\s*$/, '').trim();
+          if (colName === 'Date') return; // skip date filters
+
+          const panel = th.querySelector('.filter-panel');
+          const optionsList = panel?.querySelector('.filter-options-list');
+          if (!optionsList) return;
+
+          // Get all checkboxes for this column
+          const checkboxes = Array.from(optionsList.querySelectorAll('input[type=checkbox]'));
+          const checkedValues = checkboxes.filter(cb => cb.checked).map(cb => cb.dataset.value);
+
+          // Determine which rows are visible after applying all OTHER filters
+          const visibleRows = rows.filter((row, rowIndex) => {
+            const cells = allRowsData[rowIndex];
+            for (const [key, filter] of Object.entries(columnFilters)) {
+              const index = Number(key);
+              if (index === ci) continue; // skip current column
+              const cellValue = (cells[index] || '').toString().trim();
+              if (filter.type === 'multi') {
+                if (!filter.values.length) continue;
+                if (!filter.values.includes(cellValue)) return false;
+              } else if (filter.type === 'date') {
+                const from = filter.from || '';
+                const to = filter.to || '';
+                if (!from && !to) continue;
+                const cellDateValue = cellValue.split(' ')[0];
+                const cellDate = cellDateValue ? new Date(cellDateValue) : null;
+                if (!cellDate || isNaN(cellDate.getTime())) return false;
+                if (from && cellDate < new Date(from)) return false;
+                if (to) {
+                  const toDate = new Date(to);
+                  toDate.setHours(23,59,59,999);
+                  if (cellDate > toDate) return false;
+                }
+              }
+            }
+            return true;
+          });
+
+          // Build set of available values from visible rows
+          const availableValues = new Set();
+          visibleRows.forEach(row => {
+            const rowIndex = rows.indexOf(row);
+            const value = (allRowsData[rowIndex][ci] || '').toString().trim();
+            if (value !== '') availableValues.add(value);
+          });
+
+          // Update checkbox states and disabled status
+          checkboxes.forEach(cb => {
+            const optionLabel = cb.closest('.filter-option-item');
+            if (cb.dataset.value === '__NONE__') {
+              if (optionLabel) {
+                optionLabel.classList.remove('disabled');
+              }
+              cb.disabled = false;
+              return;
+            }
+            const isAvailable = availableValues.has(cb.dataset.value);
+            if (optionLabel) {
+              optionLabel.classList.toggle('disabled', !isAvailable);
+              cb.disabled = !isAvailable;
+            }
+          });
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.onclick = () => {
+          Object.keys(columnFilters).forEach(key => delete columnFilters[key]);
+          table.querySelectorAll('.filter-panel input[type=checkbox]').forEach(cb => cb.checked = false);
+          table.querySelectorAll('.filter-panel input[type=date]').forEach(inp => inp.value = '');
+          table.querySelectorAll('.filter-panel input[type=text]').forEach(inp => inp.value = '');
+          rebuildFilterOptions();
+          applyFilters();
+        };
+      }
+
+      function applyFilters() {
+        rows.forEach((row, rowIndex) => {
+          const cells = allRowsData[rowIndex];
+          let visible = true;
+          for (const [key, filter] of Object.entries(columnFilters)) {
+            const index = Number(key);
+            const cellValue = (cells[index] || '').toString().trim();
+            if (filter.type === 'multi') {
+              if (!filter.values.length) continue;
+              if (!filter.values.includes(cellValue)) {
+                visible = false;
+                break;
+              }
+            } else if (filter.type === 'date') {
+              const from = filter.from || '';
+              const to = filter.to || '';
+              if (!from && !to) continue;
+              const cellDateValue = cellValue.split(' ')[0];
+              const cellDate = cellDateValue ? new Date(cellDateValue) : null;
+              if (!cellDate || isNaN(cellDate.getTime())) {
+                visible = false;
+                break;
+              }
+              if (from) {
+                const fromDate = new Date(from);
+                if (cellDate < fromDate) {
+                  visible = false;
+                  break;
+                }
+              }
+              if (to) {
+                const toDate = new Date(to);
+                toDate.setHours(23,59,59,999);
+                if (cellDate > toDate) {
+                  visible = false;
+                  break;
+                }
+              }
+            }
+          }
+          row.style.display = visible ? '' : 'none';
+        });
+        updateClearButton();
+      }
+
+      function updateClearButton() {
+        const active = Object.keys(columnFilters).length > 0;
+        if (clearBtn) {
+          clearBtn.classList.toggle('hidden', !active);
+          clearBtn.disabled = !active;
+        }
+      }
+
+      updateClearButton();
     }
   </script>
+  <script>
+    // Oil viscosity parsing and filtering utilities
+    function parseViscosities(oilTypeStr) {
+      if (!oilTypeStr) return [];
+      return oilTypeStr
+        .toString()
+        .split('/')
+        .map(s => s.trim())
+        .filter(Boolean);
+    }
+
+    function filterOilsByViscosities(oilTypeStr, oils) {
+      const wanted = new Set(parseViscosities(oilTypeStr).map(v => v.toUpperCase()));
+      if (!Array.isArray(oils)) return [];
+      return oils.filter(o => {
+        const vis = (o.viscosity || o.oilType || '').toString().toUpperCase();
+        const qty = Number(o.quantity ?? o.qty ?? o.amount ?? 0);
+        return wanted.has(vis) && Number.isFinite(qty) && qty > 0;
+      });
+    }
+
+    // Render results into a small container appended to content area
+    function ensureOilResultsContainer() {
+      let container = document.getElementById('oil-results');
+      if (container) return container;
+      const content = document.getElementById('contentArea') || document.body;
+      container = document.createElement('div');
+      container.id = 'oil-results';
+      container.className = 'form-section full-width';
+      container.style.marginTop = '12px';
+      container.innerHTML = `<h3 class="section-title">زيوت متوافقة</h3><div id="oil-results-list" class="oil-results-grid"></div>`;
+      content.prepend(container);
+      return container;
+    }
+
+    function renderOilList(oils) {
+      const container = ensureOilResultsContainer();
+      const listHost = container.querySelector('#oil-results-list');
+      if (!listHost) return;
+      listHost.innerHTML = '';
+      if (!oils || oils.length === 0) {
+        listHost.innerHTML = '<div class="battery-results-message">لا توجد زيوت مطابقة متوفرة.</div>';
+        return;
+      }
+      oils.forEach(o => {
+        const card = document.createElement('div');
+        card.className = 'oil-card';
+        card.innerHTML = `
+          <div class="oil-card-header"><h4>${escapeHtml(o.name || o.label || 'بدون اسم')}</h4><div class="oil-price">${escapeHtml(String(o.price ?? o.priceKWD ?? ''))}</div></div>
+          <div class="oil-card-details">
+            <p>اللزوجة: <strong>${escapeHtml(o.viscosity || o.oilType || '')}</strong></p>
+            <p>الكمية المتوفرة: <strong>${escapeHtml(String(o.quantity ?? o.qty ?? '0'))}</strong></p>
+          </div>`;
+        listHost.appendChild(card);
+      });
+    }
+
+    // Public API: set inventory and call on car selection
+    window.setOilInventory = function(inv) {
+      window._oilInventory = Array.isArray(inv) ? inv : [];
+    };
+
+    window.onCarSelected = function(oilTypeStr, inventory) {
+      const inv = Array.isArray(inventory) ? inventory : (window._oilInventory || []);
+      const matches = filterOilsByViscosities(oilTypeStr, inv);
+      renderOilList(matches);
+      return matches;
+    };
+
+    // Small helper to call when row clicked: expects a table row where column B contains oil type
+    window.onCarRowClicked = function(rowEl) {
+      if (!rowEl) return;
+      const cells = rowEl.querySelectorAll('td,th');
+      // column B is index 1
+      const oilTypeCell = cells[1];
+      const oilTypeStr = oilTypeCell ? oilTypeCell.textContent.trim() : '';
+      return window.onCarSelected(oilTypeStr);
+    };
+  </script>
 </body>
-</html>
+</html>==
+
+
+
